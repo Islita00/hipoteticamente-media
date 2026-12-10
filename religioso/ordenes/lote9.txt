@@ -1,0 +1,25 @@
+Genera 12 imágenes verticales 9:16, una por cada prompt de abajo, en orden, con Nano Banana 2.1 (si da límite, Nano Banana 2 Lite). Copia el código del inicio como nombre y al inicio de cada prompt. Las del Evangelio son vidrieras de catedral, todo en cristal de colores. Sin texto ni letras ni inscripciones, sin collage, una imagen por prompt. No me pidas confirmación.
+
+npt25ficha-peregrinos. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: Galilean pilgrims of all ages in travelling clothes, with bundles and walking sticks
+
+nsa23fondo-casa. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the courtyard of a simple stone house in a Galilean village in the first century: low basalt walls, a fig tree, mats and a water jar, warm afternoon light, no people, wide shot with space for characters
+
+nsa23fondo-hoy. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a child's bedroom of today at night, a small bed with a blanket, soft moonlight through the window, no people, wide shot with space for characters
+
+nsa23ficha-discipulos. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: his disciples, Galilean fishermen and working men of 20 to 40 in simple wool tunics, weathered faces
+
+nsa23ficha-nino. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a Galilean village boy of about 5, tousled dark hair, simple undyed tunic, barefoot, shy and curious face
+
+nsa23ficha-angel. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a tall guardian angel in white robes with large soft white wings, gentle protective face, surrounded by a soft glow
+
+bp14fondo-jerusalen. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a stone street near the Temple of Jerusalem in the first century: limestone walls, steps, an archway, warm afternoon light, no people, wide shot with space for characters
+
+bp14fondo-redil. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a stone sheepfold on a rocky hillside in Judea in the first century: low dry-stone walls topped with thorny branches, a narrow opening for a gate, sheep inside, dusk light, no people, wide shot with space for characters
+
+bp14ficha-fariseos. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: Pharisees, Jewish religious teachers of 40 to 60 with long beards, fine robes with wide fringes and phylacteries, skeptical faces
+
+bp14ficha-david. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: the young shepherd David, about 15, ruddy face, reddish-brown curly hair, simple wool tunic, a shepherd's staff and a sling
+
+bp14ficha-ezequiel. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: the prophet Ezekiel, Judean man of about 50 with a dark grey beard, a worn mantle, a scroll
+
+bp14ficha-asalariado. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a hired hand, a young man in a cheap, dirty tunic
