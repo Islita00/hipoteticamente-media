@@ -1,0 +1,47 @@
+Genera 23 imágenes verticales 9:16, una por cada prompt de abajo, en orden, con Nano Banana 2.1 (si da límite, Nano Banana 2 Lite). Copia el código del inicio como nombre y al inicio de cada prompt. Primero salen los fondos y fichas, que se usan de referencia en las escenas con el mismo código. Sin texto ni letras ni inscripciones, sin collage, una imagen por prompt. No me pidas confirmación.
+
+ran17fondo-egipto. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a small village on the banks of the Nile in Roman Egypt: mud-brick houses, palm trees, papyrus along the water, a simple room with a sleeping mat seen through an open door, moonlight, no people, wide shot with space for characters
+
+ran17fondo-camino. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a dusty road through the hills of the land of Israel in the first century, olive trees and rocks, clear morning light, no people, wide shot with space for characters
+
+ran17fondo-nazaret. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the small village of Nazareth in first-century Galilee: a few dozen simple stone houses with flat roofs, olive trees and terraces on the hillside, morning light, no people, wide shot with space for characters
+
+ran17ficha-jose. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: Saint Joseph of Nazareth, Galilean Jewish man of about 31, olive skin, short dark beard, short dark wavy hair, strong calloused carpenter's hands, simple undyed wool tunic with a brown mantle; quiet, protective and thoughtful face
+
+ran17ficha-maria. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: the Virgin Mary, young Galilean Jewish woman of about 17, olive skin, gentle dark eyes, simple undyed tunic and a blue-grey veil, serene face
+
+ran17ficha-nino. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: the child Jesus at about 2, Galilean Jewish toddler with dark wavy hair and dark brown eyes, simple off-white tunic, calm, serious little face, not smiling
+
+ran17ficha-angel. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: an angel in white robes with large soft white wings, surrounded by a soft glow
+
+ran17ficha-arquelao. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: Herod Archelaus, young king of about 20, rich robes and a gold diadem, arrogant cold face
+
+ran17ficha-herodes. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: Herod the Great, about 70, heavy old king with a grey beard, rich purple robes and a gold diadem
+
+ri17fondo-aldea. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a village square in Galilee in the first century: stone houses, a well, a fig tree, morning light, no people, wide shot with space for characters
+
+ri17fondo-granero. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the estate of a rich Galilean landowner in the first century: large stone storehouses, heaps of golden grain on a threshing floor, fields of harvested wheat, golden harvest light, no people, wide shot with space for characters
+
+ri17fondo-noche. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a luxurious room in a rich first-century house at night: carved couches with cushions, a table with wine, bread and fruit, chests of treasure, oil lamps, no people, wide shot with space for characters
+
+ri17ficha-hombre. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a young Galilean man of about 25 in a decent tunic, frustrated, pleading face
+
+ri17ficha-hermanos. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: two Galilean brothers in their 20s and 30s, an old father with a white beard
+
+ri17ficha-rico. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a wealthy Galilean landowner of about 55, well-fed, short grey beard, fine embroidered robes and gold rings, self-satisfied face
+
+b20fondo-monte. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a grassy hillside above the Sea of Galilee in the first century, wildflowers and rocks, the blue lake below, morning light, no people, wide shot with space for characters
+
+b20ficha-discipulos. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: his disciples, Galilean fishermen and working men of 20 to 40 in simple wool tunics, weathered faces
+
+b20ficha-gente. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a crowd of poor Galilean villagers of all ages: farmers, mothers with children, old people, the sick, in worn tunics
+
+tan23fondo-taller. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the interior of a simple carpenter's workshop in a first-century stone house in Nazareth: a wooden workbench, hand saws, an adze, planks and shavings on the floor, sunlight through an open door, no people, wide shot with space for characters
+
+tan23fondo-nazaret. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the small village of Nazareth in first-century Galilee: a few dozen simple stone houses with flat roofs, olive trees and terraces on the hillside, morning light, no people, wide shot with space for characters
+
+tan23ficha-jose. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: Saint Joseph of Nazareth, Galilean Jewish man of about 30, olive skin, short dark beard, short dark wavy hair, strong calloused carpenter's hands, simple undyed wool tunic with a brown mantle; quiet, protective and thoughtful face
+
+tan23ficha-maria. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: the Virgin Mary, Galilean Jewish woman of about 40, olive skin, gentle dark eyes, simple undyed tunic and a blue-grey veil, serene face
+
+tan23ficha-vecinos. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: villagers of Nazareth, Galilean farmers and their wives of 25 to 60 in simple wool tunics, weathered faces
