@@ -1,0 +1,15 @@
+Genera 7 imágenes verticales 9:16, una por cada prompt de abajo, en orden, con Nano Banana 2.1 (si da límite, Nano Banana 2 Lite). Copia el código del inicio como nombre y al inicio de cada prompt. Primero salen los fondos y fichas, que se usan de referencia en las escenas con el mismo código. Sin texto ni letras ni inscripciones, sin collage, una imagen por prompt. No me pidas confirmación.
+
+aap22fondo-campo. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the hills near Bethlehem in the first century at night: stony pasture, a low stone sheepfold, a small campfire, a sky full of stars, the lights of the little town far away, no people, wide shot with space for characters
+
+aap22fondo-establo. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the interior of a humble cave stable in Bethlehem at night: rough stone walls, straw, a stone manger, an oil lamp, no people, wide shot with space for characters
+
+aap22ficha-pastores. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: four shepherds of Bethlehem: an old man with a white beard, two men of about 35 with dark beards and a boy of 14, rough brown wool cloaks, wooden staffs, weathered faces
+
+aap22ficha-angel. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: an angel of the Lord in dazzling white robes with large white wings, majestic and gentle face
+
+aap22ficha-maria. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: the Virgin Mary, young Galilean Jewish woman of about 16, olive skin, gentle dark eyes, simple undyed tunic and a blue-grey veil, serene face
+
+aap22ficha-jose. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: Saint Joseph of Nazareth, Galilean Jewish man of about 30, olive skin, short dark beard, short dark wavy hair, strong calloused carpenter's hands, simple undyed wool tunic with a brown mantle; quiet, protective and thoughtful face
+
+aap22ficha-nino. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: the newborn baby Jesus, wrapped in plain white swaddling bands, peaceful sleeping face
