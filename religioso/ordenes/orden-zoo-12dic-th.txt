@@ -1,0 +1,21 @@
+Genera 10 imágenes verticales 9:16, una por cada prompt, en orden. Pon a cada imagen como nombre exacto el código del prompt. Usa Nano Banana 2.1. Estilo para todas: fotografía hiperrealista de naturaleza, primerísimo plano espectacular, colores muy saturados, contraste alto, luz dramática, fondo desenfocado, un único sujeto claro que llama la atención al primer vistazo. SIN texto, SIN letras, SIN números, SIN logotipos ni marcas de agua.
+
+th-barbudo: dragón barbudo naranja saludando con una pata levantada muy cerca de la cámara, ojos grandes, desierto rojo
+
+th-foca: foca leopardo gigante con la boca abierta ofreciendo un pingüino a un buzo con cámara que abre mucho los ojos, agua turquesa
+
+th-cajas: gato naranja sentado muy serio dentro de un cuadrado de cinta roja en el suelo, mirada intensa a cámara
+
+th-oido: gato gris con ojos enormes y orejas en alto junto a un altavoz, expresión de asombro total
+
+th-colillas: gorrión en primerísimo plano con una colilla de cigarro en el pico, mirada desafiante
+
+th-guepardo: guepardo con cara de miedo abrazado a un perro labrador sonriente, primerísimo plano
+
+th-hormiga: hormiga roja operando la pata de otra hormiga, macro extremo, luz dramática de quirófano
+
+th-licaon: licaón estornudando hacia la cámara con gotas volando y orejas enormes
+
+th-lagrimas: tortuga amazónica con mariposas naranjas y amarillas bebiendo de sus ojos, primerísimo plano
+
+th-pescador: martín pescador azul brillante en primer plano con un tren bala japonés de morro largo detrás
