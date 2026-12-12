@@ -1,0 +1,47 @@
+Genera 23 imágenes verticales 9:16, una por cada prompt, en orden. Pon a cada imagen como nombre exacto el código del prompt. Usa Nano Banana 2.1. Estilo para todas: fotografía hiperrealista de naturaleza, luz natural cinematográfica, colores vivos, vertical 9:16, sin texto, sin letras, sin marcas de agua. Una sola foto (no collage ni pantalla partida). Los animales con el mismo prefijo de código son siempre el mismo individuo.
+
+bar-01: bearded dragon raising one front leg as if waving hello at the camera, ilustrando la frase: "Este lagarto te está saludando con la mano."
+
+bar-02: bearded dragon slowly circling its raised front leg on a red rock, ilustrando la frase: "Levanta una pata y la mueve despacito."
+
+bar-03: close up of a bearded dragon face looking sideways, serious, ilustrando la frase: "Pero no te está diciendo hola."
+
+bar-04: small bearded dragon waving its arm in front of a much bigger one, ilustrando la frase: "Te dice: tranquilo, no quiero pelea."
+
+bar-05: bearded dragon standing on a rock in the red Australian outback, ilustrando la frase: "Es el dragón barbudo, y vive en Australia."
+
+bar-06: tiny baby bearded dragon waving its arm on a branch, ilustrando la frase: "Saludan, sobre todo, los pequeños y algunas hembras."
+
+bar-07: big male bearded dragon bobbing his head with puffed beard, facing a small waving one, ilustrando la frase: "El jefe responde moviendo la cabeza."
+
+bar-08: two bearded dragons face to face, one with a raised leg, calm, ilustrando la frase: "¿Y si los saludos se inventaron para no pelear?"
+
+bar-09: angry bearded dragon with puffed jet black beard and open mouth, ilustrando la frase: "Ojo, que si se enfada se le ennegrece la barba."
+
+bar-10: human hand gently waving next to a relaxed bearded dragon on a rock, ilustrando la frase: "Devuélvele el gesto con calma, porque"
+
+foc-01: huge leopard seal underwater offering a penguin to a scuba diver with a camera, ilustrando la frase: "Esta foca le llevó pingüinos a un fotógrafo."
+
+foc-02: leopard seal looking curiously and tenderly at an underwater photographer, ilustrando la frase: "Según él, pensó que no sabía cazar."
+
+foc-03: enormous leopard seal with wide open mouth showing big teeth, underwater, ilustrando la frase: "Era una foca leopardo, enorme y con dientazos."
+
+foc-04: leopard seal releasing a live penguin in front of the diver, penguin swimming, ilustrando la frase: "Primero le soltó delante un pingüino vivo."
+
+foc-05: leopard seal pushing a motionless penguin against the diver camera, insistent, ilustrando la frase: "Como él no lo cogía, se lo puso más fácil."
+
+foc-06: leopard seal waiting beside a diver under antarctic ice, several penguins floating, ilustrando la frase: "Estuvo así cuatro días enteros."
+
+foc-07: leopard seal head very close to the diver mask, puzzled expression, ilustrando la frase: "¿Qué pensaría ella de un animal tan torpe?"
+
+foc-08: underwater photographer shaking his head with wide surprised eyes behind the mask, leopard seal holding a penguin, ilustrando la frase: "Él se llama Paul Nicklen, y no comió ninguno."
+
+foc-09: leopard seal resting on an antarctic ice floe, imposing, ilustrando la frase: "Cuando te digan que es una fiera, cuéntales que"
+
+caj-01: cat sitting perfectly inside a square outlined with tape on a wooden floor, ilustrando la frase: "Tu gato se sienta en cajas que no existen."
+
+caj-02: person hand sticking tape on the floor making a square while a cat watches intently, ilustrando la frase: "Dibuja un cuadrado en el suelo y espera."
+
+caj-03: cat curled up inside a taped square on the floor, content, ilustrando la frase: "Muchos se meten, como si tuviera paredes."
+
+caj-04: four L shaped tape corners on the floor forming an illusory square with a cat sitting inside, ilustrando la frase: "Y ni hace falta dibujarlo entero."
