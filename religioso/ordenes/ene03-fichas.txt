@@ -1,0 +1,19 @@
+Genera 9 imágenes verticales 9:16, una por cada prompt de abajo, en orden, con Nano Banana 2.1 (si da límite, Nano Banana 2 Lite). Copia el código del inicio como nombre y al inicio de cada prompt. Primero salen los fondos y fichas, que se usan de referencia en las escenas con el mismo código. Sin texto ni letras ni inscripciones, sin collage, una imagen por prompt. No me pidas confirmación.
+
+nj18fondo-casa. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the interior of a simple stone house in first-century Judea, clay floor, an oil lamp in a niche, a woven mat and a wooden stool, soft night light, no people, wide shot with space for characters
+
+nj18fondo-templo. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the ornate bronze-covered Beautiful Gate of the Temple of Jerusalem in the first century, broad white stone steps, morning light, no people, wide shot with space for characters
+
+nj18ficha-maria. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: the Virgin Mary, young Galilean Jewish woman of about 16, olive skin, gentle dark eyes, simple undyed tunic and a blue-grey veil, serene face
+
+nj18ficha-jose. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: Saint Joseph of Nazareth, Galilean Jewish man of about 30, olive skin, short dark beard, short dark wavy hair, strong calloused carpenter's hands, simple undyed wool tunic with a brown mantle; quiet, protective and thoughtful face
+
+nj18ficha-nino. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: the newborn baby Jesus, wrapped in plain white swaddling bands, peaceful sleeping face
+
+nj18ficha-gabriel. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: the archangel Gabriel, tall, in white robes with large white wings, radiant gentle face
+
+nj18ficha-pedro. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: Saint Peter, sturdy Galilean fisherman of about 40, short curly grey-brown beard and hair, blue-grey tunic and ochre mantle
+
+nj18ficha-juan. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: Saint John, young Galilean of about 20, beardless, dark wavy hair, green tunic
+
+nj18ficha-lisiado. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a lame man of about 40, thin, with an unkempt dark beard, patched brown tunic, a begging bowl
