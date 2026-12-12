@@ -1,0 +1,43 @@
+Genera 21 imágenes verticales 9:16, una por cada prompt, en orden. Pon a cada imagen como nombre exacto el código del prompt. Usa Nano Banana 2.1. Estilo para todas: fotografía hiperrealista de naturaleza, luz natural cinematográfica, colores vivos, vertical 9:16, sin texto, sin letras, sin marcas de agua. Una sola foto (no collage ni pantalla partida). Los animales con el mismo prefijo de código son siempre el mismo individuo.
+
+hor-05: macro of an ant cleaning a leg wound of another ant with its mouthparts, ilustrando la frase: "Primero limpian bien la herida con la boca."
+
+hor-06: macro of an ant with mandibles closed on the upper leg of a companion, concentrated, ilustrando la frase: "Luego muerden y muerden, hasta cuarenta minutos."
+
+hor-07: macro of a patient ant lying still while another ant works on its leg, ilustrando la frase: "Y la paciente ni se mueve."
+
+hor-08: macro of an ant standing upright like a doctor over a resting ant, warm light, ilustrando la frase: "¿Quién les enseñó a ser médicas?"
+
+hor-09: macro of a healed ant with five legs walking happily with its colony, ilustrando la frase: "Se salvan nueve de cada diez."
+
+hor-10: macro of an ant inspecting with antennae a wounded leg near the foot of another ant, ilustrando la frase: "Y saben cuándo cortar y cuándo solo limpiar."
+
+lic-01: african wild dog sneezing hard with eyes closed and droplets in the air, close up, ilustrando la frase: "Estos perros salvajes votan estornudando."
+
+lic-03: african wild dog mid sneeze while the rest of the pack looks at it, ilustrando la frase: "Y el que quiere salir, estornuda."
+
+lic-05: researcher in a jeep in Botswana watching a pack of african wild dogs with binoculars, amazed smile, ilustrando la frase: "Lo descubrieron en Botsuana, en 2017."
+
+mar-01: several butterflies drinking tears from the eyes of a yellow spotted Amazon river turtle, close up, ilustrando la frase: "Estas mariposas se beben las lágrimas de una tortuga."
+
+mar-02: Amazon river turtle resting motionless on a log with butterflies on its head, peaceful, ilustrando la frase: "Y la tortuga ni se mueve."
+
+mar-07: butterflies clustered around a turtle eye, extreme macro, ilustrando la frase: "¿Dejarías tú que alguien se bebiera tus lágrimas?"
+
+mar-08: butterflies drinking at the eye of a black caiman, close up, ilustrando la frase: "También se atreven con el caimán."
+
+mar-09: orange butterflies perched calmly next to the eye of a caiman in a river, ilustrando la frase: "Se le posan junto al ojo, tan tranquilas."
+
+mar-10: Amazon turtle with a tear in its eye and a butterfly sipping it, content expression, ilustrando la frase: "Así que, si la ves llorar, no está triste:"
+
+pes-01: kingfisher flying beside the long nose of a Japanese 500 series Shinkansen bullet train, ilustrando la frase: "Este pájaro arregló el tren bala de Japón."
+
+pes-04: Japanese engineer with glasses smiling in delight while watching a kingfisher through binoculars, ilustrando la frase: "A un ingeniero del tren le encantaban los pájaros."
+
+pes-05: kingfisher diving at high speed towards the water, frozen motion, ilustrando la frase: "El martín pescador se lanza al agua a toda velocidad."
+
+pes-06: kingfisher entering the water beak first with almost no splash, ilustrando la frase: "Y apenas salpica, gracias a su pico."
+
+pes-08: side view comparison of a kingfisher beak and the long pointed nose of the Shinkansen 500 behind it, ilustrando la frase: "Él le puso ese mismo pico al tren."
+
+pes-09: sleek white Japanese bullet train with very long pointed nose exiting a tunnel quietly, ilustrando la frase: "Desde 1997 es más silencioso, y gasta menos."
