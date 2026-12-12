@@ -1,0 +1,47 @@
+Genera 23 imágenes verticales 9:16, una por cada prompt, en orden. Pon a cada imagen como nombre exacto el código del prompt. Usa Nano Banana 2.1. Estilo para todas: fotografía hiperrealista de naturaleza, luz natural cinematográfica, colores vivos, vertical 9:16, sin texto, sin letras, sin marcas de agua. Una sola foto (no collage ni pantalla partida). Los animales con el mismo prefijo de código son siempre el mismo individuo.
+
+caj-05: top view of a cat sitting between four tape corners, ilustrando la frase: "Con las cuatro esquinas, él ya ve la caja."
+
+caj-06: cat sitting inside a taped square in a New York apartment with skyline in the window, ilustrando la frase: "Lo comprobaron en Nueva York, en 2021."
+
+caj-07: cat squeezed happily inside a tiny cardboard box, curious eyes, ilustrando la frase: "¿Por qué le gustará tanto estar encerrado?"
+
+caj-09: calm shelter cat peeking from a cardboard box in an animal shelter, ilustrando la frase: "En Holanda, los que tenían caja se estresaban menos."
+
+caj-10: cat stepping into a square of adhesive tape on a living room floor, seen from above, ilustrando la frase: "Haz la prueba con cinta adhesiva:"
+
+sab-02: cat with one ear swivelled towards a doorway, listening, person silhouette walking in the hallway behind, ilustrando la frase: "Te sigue por la casa solo con el oído."
+
+gor-01: house sparrow carrying a cigarette butt in its beak to a nest lined with cigarette butts, ilustrando la frase: "Estos pájaros llenan su nido de colillas."
+
+gor-03: macro of a bird nest with tiny mites fleeing from a cigarette filter, ilustrando la frase: "Lo hacen para echar a los bichos."
+
+gor-04: scientist hands examining a bird nest full of cigarette filters with tweezers in a lab, ilustrando la frase: "La nicotina espanta a los parásitos del nido."
+
+gor-07: house finch looking at a cigarette butt held in its beak, city background, ilustrando la frase: "Cuantas más colillas, menos parásitos había."
+
+gor-09: fragile newborn chicks in a nest mixed with cigarette filters, open beaks, ilustrando la frase: "Pero tiene un precio: también daña a sus pollitos."
+
+gor-10: discarded cigarette butt on a city sidewalk with a sparrow about to pick it up, ilustrando la frase: "Así que no tires ninguna al suelo:"
+
+gue-01: cheetah lying next to a golden labrador dog, both relaxed, cheetah leaning on the dog, ilustrando la frase: "Este guepardo tiene un perro de apoyo emocional."
+
+gue-02: nervous cheetah with alert wide eyes and flattened ears, ilustrando la frase: "Los guepardos son nerviosos: todo les asusta."
+
+gue-03: calm dog lying relaxed and yawning beside a tense cheetah, ilustrando la frase: "El perro, en cambio, ni se inmuta."
+
+gue-04: cheetah gazing at its dog friend and relaxing, eyes half closed, ilustrando la frase: "Y el guepardo lo mira y se relaja."
+
+gue-06: cheetah cub and puppy sleeping together cuddled, ilustrando la frase: "Los juntan de cachorros y crecen como hermanos."
+
+gue-08: young cheetah and dog playing together with a rope toy on grass, ilustrando la frase: "Juegan juntos, pero comen separados."
+
+gue-09: two pairs of cheetah and dog friends resting in a zoo enclosure, ilustrando la frase: "Hoy hay parejas así en varios zoos."
+
+hor-01: extreme macro of a reddish carpenter ant tending the injured leg of another ant, ilustrando la frase: "Estas hormigas operan a sus compañeras heridas."
+
+hor-02: macro of a carpenter ant biting at the leg joint of an injured ant, ilustrando la frase: "Les cortan la pata para salvarles la vida."
+
+hor-03: macro of two ants alone, one caring for the other, dramatic light, ilustrando la frase: "Ningún otro animal conocido hace eso."
+
+hor-04: macro of Florida carpenter ants Camponotus floridanus on sandy soil with palm background, ilustrando la frase: "Lo vieron en hormigas de Florida, en 2024."
