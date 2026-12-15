@@ -1,0 +1,11 @@
+Genera 5 imágenes verticales 9:16, una por cada prompt de abajo, en orden, con Nano Banana 2.1 (si da límite, Nano Banana 2 Lite). Copia el código del inicio como nombre y al inicio de cada prompt. Primero salen los fondos y fichas, que se usan de referencia en las escenas con el mismo código. Sin texto ni letras ni inscripciones, sin collage, una imagen por prompt. No me pidas confirmación.
+
+pv14fondo-establo. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the interior of a humble cave stable in Bethlehem at night: rough stone walls, straw, a stone manger, an oil lamp, no people, wide shot with space for characters
+
+pv14fondo-sinagoga. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the interior of the first-century synagogue of Capernaum by the sea of Galilee: black basalt columns and stone benches along the walls, daylight from the door, no people, wide shot with space for characters
+
+pv14fondo-cenaculo. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the upper room in Jerusalem at night: a low long table with bread and a cup, oil lamps, dark arched windows, no people, wide shot with space for characters
+
+pv14ficha-gente. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: Galilean villagers, men and women of 25 to 60 in simple wool tunics, weathered insistent faces
+
+pv14ficha-apostoles. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: the twelve apostles, Galilean men of 20 to 50 in simple coloured tunics, bearded except the youngest
