@@ -1,0 +1,7 @@
+Genera 3 imágenes verticales 9:16, una por cada prompt de abajo, en orden, con Nano Banana 2.1 (si da límite, Nano Banana 2 Lite). Copia el código del inicio como nombre y al inicio de cada prompt. Primero salen los fondos y fichas, que se usan de referencia en las escenas con el mismo código. Sin texto ni letras ni inscripciones, sin collage, una imagen por prompt. No me pidas confirmación.
+
+jotn23fondo-monte. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a rocky hillside above the Sea of Galilee at night under a sky full of stars, a few olive trees, the dark lake far below, no people, wide shot with space for characters
+
+jotn23fondo-llano. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the same hillside at early dawn, pink and gold sky, a wide flat meadow below the rocks, no people, wide shot with space for characters
+
+jotn23ficha-apostoles. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: the twelve apostles, Galilean men of 20 to 50 in simple coloured tunics, bearded except the youngest
