@@ -1,0 +1,7 @@
+Genera 3 imágenes verticales 9:16, una por cada prompt de abajo, en orden, con Nano Banana 2.1 (si da límite, Nano Banana 2 Lite). Copia el código del inicio como nombre y al inicio de cada prompt. Primero salen los fondos y fichas, que se usan de referencia en las escenas con el mismo código. Sin texto ni letras ni inscripciones, sin collage, una imagen por prompt. No me pidas confirmación.
+
+jap17fondo-pretorio. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the stone courtyard of a Roman governor's palace in Jerusalem at dawn, columns, a raised paved platform with a judge's chair, cold blue light, no people, wide shot with space for characters
+
+jap17ficha-pilato. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: Pontius Pilate, Roman prefect of Judea, about 45, short cropped greying hair, clean-shaven, tired severe face, white tunic with a heavy cloak fastened by a bronze brooch
+
+jap17ficha-soldados. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: Roman legionary guards in red tunics, bronze helmets and iron breastplates, spears held upright
