@@ -1,0 +1,13 @@
+Genera 6 imágenes verticales 9:16, una por cada prompt de abajo, en orden, con Nano Banana 2.1 (si da límite, Nano Banana 2 Lite). Copia el código del inicio como nombre y al inicio de cada prompt. Primero salen los fondos y fichas, que se usan de referencia en las escenas con el mismo código. Sin texto ni letras ni inscripciones, sin collage, una imagen por prompt. No me pidas confirmación.
+
+gm19fondo-lago. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the shore of the Sea of Galilee with a small wooden fishing boat a few metres from the beach, green hills, soft morning light, no people, wide shot with space for characters
+
+gm19fondo-monte. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a single gigantic majestic cedar on top of a high mountain of Israel, dramatic golden sky, many birds in its branches, no people, wide shot with space for characters
+
+gm19fondo-huerto. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a small first-century Galilean vegetable garden with rows of low plants and a stone wall, warm light, no people, wide shot with space for characters
+
+gm19ficha-multitud. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a large Galilean crowd in simple first-century clothes, standing on the beach, attentive curious faces
+
+gm19ficha-ezequiel. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: the prophet Ezekiel, man of about 50, long dark grey beard, worn dark blue mantle, intense eyes
+
+gm19ficha-hortelano. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a Galilean gardener of about 50, grey beard, short brown tunic, soil on his hands
