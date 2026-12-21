@@ -1,0 +1,15 @@
+Genera 7 imágenes verticales 9:16, una por cada prompt de abajo, en orden, con Nano Banana 2.1 (si da límite, Nano Banana 2 Lite). Copia el código del inicio como nombre y al inicio de cada prompt. Primero salen los fondos y fichas, que se usan de referencia en las escenas con el mismo código. Sin texto ni letras ni inscripciones, sin collage, una imagen por prompt. No me pidas confirmación.
+
+dto15fondo-monte. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a green hillside above the Sea of Galilee in soft morning light, scattered rocks and wild grass, no people, wide shot with space for characters
+
+dto15fondo-templo. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the inner court of the Jerusalem Temple of the first century, white and gold stone walls, a large square stone altar with a ramp and a thin column of smoke in the distance, no people, wide shot with space for characters
+
+dto15fondo-camino. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a dusty road through dry hills between Jerusalem and Galilee in late afternoon light, no people, wide shot with space for characters
+
+dto15ficha-hombre. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a Galilean peasant of about 40, sun-tanned face, short dark beard, brown wool tunic, a travel bag, carrying a white lamb in his arms
+
+dto15ficha-hermano. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: his brother, about 35, similar features, dark green tunic, hurt and guarded face
+
+dto15ficha-sacerdote. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a Jewish Temple priest in a white linen tunic, white sash and white turban
+
+dto15ficha-discipulos. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: Galilean disciples in simple tunics sitting on the grass, attentive faces
