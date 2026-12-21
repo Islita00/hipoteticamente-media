@@ -1,0 +1,15 @@
+Genera 7 imágenes verticales 9:16, una por cada prompt de abajo, en orden, con Nano Banana 2.1 (si da límite, Nano Banana 2 Lite). Copia el código del inicio como nombre y al inicio de cada prompt. Primero salen los fondos y fichas, que se usan de referencia en las escenas con el mismo código. Sin texto ni letras ni inscripciones, sin collage, una imagen por prompt. No me pidas confirmación.
+
+aase19fondo-monte. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a grassy hillside above the Sea of Galilee in warm morning light, no people, wide shot with space for characters
+
+aase19fondo-calzada. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a paved Roman road with a cylindrical stone milestone crossing dry Judean hills, harsh midday light, no people, wide shot with space for characters
+
+aase19fondo-campos. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. two neighbouring terraced fields in Galilee divided by a low stone wall, sun breaking through rain clouds, no people, wide shot with space for characters
+
+aase19fondo-calvario. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a bare rocky hill outside the walls of Jerusalem under a dark stormy sky with one ray of light, no people, wide shot with space for characters
+
+aase19ficha-gente. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: Galilean and Judean listeners in simple first-century clothes, seated on the grass
+
+aase19ficha-soldado. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a Roman soldier of about 30, clean-shaven, iron helmet, chain mail over a red-brown tunic, hard tired face
+
+aase19ficha-campesino. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a Jewish peasant of about 40, dark beard, worn grey tunic, sun-tanned face
