@@ -1,0 +1,13 @@
+Genera 6 imágenes verticales 9:16, una por cada prompt de abajo, en orden, con Nano Banana 2.1 (si da límite, Nano Banana 2 Lite). Copia el código del inicio como nombre y al inicio de cada prompt. Primero salen los fondos y fichas, que se usan de referencia en las escenas con el mismo código. Sin texto ni letras ni inscripciones, sin collage, una imagen por prompt. No me pidas confirmación.
+
+vs23fondo-sala. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a simple stone room in Jerusalem at night with a low table, cushions on the floor and clay oil lamps lit, no people, wide shot with space for characters
+
+vs23fondo-templo. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the entrance of the Jerusalem Temple sanctuary of the first century, white stone and gold, a huge golden vine with hanging golden grape clusters above the doorway, no people, wide shot with space for characters
+
+vs23fondo-vina. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a terraced vineyard on a Judean hillside in warm light, old twisted vines with green leaves, no people, wide shot with space for characters
+
+vs23ficha-discipulos. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: the disciples, Galilean men in simple tunics reclining around the table, worried attentive faces
+
+vs23ficha-vinador. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a Judean vinedresser of about 60, grey beard, short brown tunic, a small curved pruning knife
+
+vs23ficha-peregrinos. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: Jewish pilgrims in simple mantles, seen from behind, looking up
