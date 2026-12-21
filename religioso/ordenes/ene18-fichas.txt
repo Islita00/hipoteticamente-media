@@ -1,0 +1,15 @@
+Genera 7 imágenes verticales 9:16, una por cada prompt de abajo, en orden, con Nano Banana 2.1 (si da límite, Nano Banana 2 Lite). Copia el código del inicio como nombre y al inicio de cada prompt. Primero salen los fondos y fichas, que se usan de referencia en las escenas con el mismo código. Sin texto ni letras ni inscripciones, sin collage, una imagen por prompt. No me pidas confirmación.
+
+tf18fondo-templo. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the outer court of the Temple of Jerusalem in the first century, colonnades with tall limestone columns, sunlit stone pavement, no people, wide shot with space for characters
+
+tf18fondo-camino. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a dusty crossroads outside an ancient walled town of first-century Judea, olive trees and low stone walls, late afternoon light, no people, wide shot with space for characters
+
+tf18fondo-sala. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a large royal banquet hall of the first-century Near East at night, stone columns with garlands, low tables with bread, fruit and cups, many oil lamps, no people, wide shot with space for characters
+
+tf18ficha-rey. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: the king of the parable, a dignified man of about 60, long white beard, thin gold crown, long purple and gold robe
+
+tf18ficha-invitado. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: the guest without a wedding garment, a man of about 35, short black beard, proud face, dusty dark brown everyday tunic
+
+tf18ficha-invitados. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: wedding guests of every kind, poor and rich, young and old, all wearing the same clean white festive mantle over their clothes
+
+tf18ficha-criados. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: two servants of the king in short cream tunics with blue sashes
