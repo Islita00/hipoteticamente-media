@@ -1,0 +1,15 @@
+Genera 7 imágenes verticales 9:16, una por cada prompt de abajo, en orden, con Nano Banana 2.1 (si da límite, Nano Banana 2 Lite). Copia el código del inicio como nombre y al inicio de cada prompt. Primero salen los fondos y fichas, que se usan de referencia en las escenas con el mismo código. Sin texto ni letras ni inscripciones, sin collage, una imagen por prompt. No me pidas confirmación.
+
+tc20fondo-lago. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the shore of the Sea of Galilee in clear morning light, a wooden fishing boat near the beach, no people, wide shot with space for characters
+
+tc20fondo-noche. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a ploughed wheat field in Galilee at night under a full moon, a small stone farmhouse in the distance, no people, wide shot with space for characters
+
+tc20fondo-campo. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the same wheat field in daylight with tall ripening ears, the same small stone farmhouse in the distance, no people, wide shot with space for characters
+
+tc20ficha-dueno. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: the owner of the field, a Galilean farmer of about 55, grey beard, weathered calm face, ochre tunic and a brown mantle
+
+tc20ficha-enemigo. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: the enemy, a hooded man in a dark cloak, face hidden in shadow, carrying a small sack
+
+tc20ficha-trabajadores. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: three young farm workers in short plain tunics with sickles at their belts
+
+tc20ficha-gente. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a Galilean crowd of men, women and children in simple tunics, seen mostly from behind
