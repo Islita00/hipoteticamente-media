@@ -1,0 +1,19 @@
+Genera 9 imágenes verticales 9:16, una por cada prompt de abajo, en orden, con Nano Banana 2.1 (si da límite, Nano Banana 2 Lite). Copia el código del inicio como nombre y al inicio de cada prompt. Primero salen los fondos y fichas, que se usan de referencia en las escenas con el mismo código. Sin texto ni letras ni inscripciones, sin collage, una imagen por prompt. No me pidas confirmación.
+
+jatu33fondo-casa. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the crowded courtyard of a first-century Galilean house of dark basalt stone, a stone stairway to the flat roof, morning light, no people, wide shot with space for characters
+
+jatu33fondo-calle. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a narrow street of a first-century Galilean lakeside town with basalt houses and the lake glimpsed at the end, no people, wide shot with space for characters
+
+jatu33fondo-samaria. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a rocky hilltop road in ancient Samaria at midday, dry hills and a few olive trees, no people, wide shot with space for characters
+
+jatu33fondo-sinagoga. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the interior of a first-century synagogue of basalt with stone benches along the walls and columns, soft light, no people, wide shot with space for characters
+
+jatu33ficha-escribas. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: three scribes from Jerusalem, men of about 50 in long fine robes with blue tassels at the corners, small leather phylacteries on the forehead, stern suspicious faces
+
+jatu33ficha-multitud. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a Galilean crowd of men, women and old people in simple first-century clothes
+
+jatu33ficha-liberado. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a thin Galilean man of about 30 just freed from a demon, torn tunic, exhausted relieved face
+
+jatu33ficha-elias. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: the prophet Elijah, lean old man with long grey hair and beard, a rough hair mantle and a leather belt
+
+jatu33ficha-mensajeros. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: two royal messengers of ancient Israel in short tunics and travel cloaks, frightened faces
