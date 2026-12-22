@@ -1,0 +1,13 @@
+Genera 6 imágenes verticales 9:16, una por cada prompt de abajo, en orden, con Nano Banana 2.1 (si da límite, Nano Banana 2 Lite). Copia el código del inicio como nombre y al inicio de cada prompt. Primero salen los fondos y fichas, que se usan de referencia en las escenas con el mismo código. Sin texto ni letras ni inscripciones, sin collage, una imagen por prompt. No me pidas confirmación.
+
+pma13fondo-lago. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the Sea of Galilee at night seen from a fishing boat, dark calm water, distant hills, a lantern on the boat, no people, wide shot with space for characters
+
+pma13fondo-orilla. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a pebbly shore of the Sea of Galilee at dawn, a small fire of burning coals on the stones, mist on the water, no people, wide shot with space for characters
+
+pma13fondo-patio. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the courtyard of the high priest house in Jerusalem at night, a charcoal fire in a brazier, stone walls and an arch, no people, wide shot with space for characters
+
+pma13ficha-pedro. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: Simon Peter, Galilean fisherman of about 40, short grey-streaked curly beard, strong hands, simple fishing tunic
+
+pma13ficha-juan. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: John, the beloved disciple, beardless young man of about 20, wavy brown hair, fishing tunic
+
+pma13ficha-discipulos. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: Thomas, Nathanael, James and two other disciples, Galilean men in fishing clothes
