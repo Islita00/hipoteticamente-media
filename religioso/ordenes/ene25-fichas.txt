@@ -1,0 +1,17 @@
+Genera 8 imágenes verticales 9:16, una por cada prompt de abajo, en orden, con Nano Banana 2.1 (si da límite, Nano Banana 2 Lite). Copia el código del inicio como nombre y al inicio de cada prompt. Primero salen los fondos y fichas, que se usan de referencia en las escenas con el mismo código. Sin texto ni letras ni inscripciones, sin collage, una imagen por prompt. No me pidas confirmación.
+
+jsaa24fondo-jerusalen. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the hall of the high priest in first-century Jerusalem, stone columns and oil lamps, no people, wide shot with space for characters
+
+jsaa24fondo-camino. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a dry rocky road across the plains toward Damascus with the snowy peak of Mount Hermon far away, midday, no people, wide shot with space for characters
+
+jsaa24fondo-damasco. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a long straight colonnaded street of Roman Damascus in the first century, shops and stone arches, no people, wide shot with space for characters
+
+jsaa24fondo-casa. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a modest dim upper room in a house of first-century Damascus, a mat on the floor and a small window, no people, wide shot with space for characters
+
+jsaa24ficha-saulo. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: Saul of Tarsus, Jewish man in his early thirties, dark beard, short dark hair, fine travel cloak over a tunic, leather belt
+
+jsaa24ficha-acompanantes. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: Saul companions, three armed temple guards in tunics and cloaks with short swords
+
+jsaa24ficha-sumo. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: the high priest, elderly man with a long white beard, rich robes and a white turban
+
+jsaa24ficha-ananias. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: Ananias of Damascus, Jewish disciple of about 50, grey-streaked beard, simple brown mantle, kind fearful face
