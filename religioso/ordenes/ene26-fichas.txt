@@ -1,0 +1,17 @@
+Genera 8 imágenes verticales 9:16, una por cada prompt de abajo, en orden, con Nano Banana 2.1 (si da límite, Nano Banana 2 Lite). Copia el código del inicio como nombre y al inicio de cada prompt. Primero salen los fondos y fichas, que se usan de referencia en las escenas con el mismo código. Sin texto ni letras ni inscripciones, sin collage, una imagen por prompt. No me pidas confirmación.
+
+nshc28fondo-nazaret. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the courtyard of a modest first-century house in Galilee with a stone oven and an olive tree, no people, wide shot with space for characters
+
+nshc28fondo-camino. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a road climbing from Galilee toward Jerusalem among dry hills, groups of pilgrims far away, no people in the foreground, wide shot with space for characters
+
+nshc28fondo-jerusalen. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. first-century Jerusalem during the feast of Tabernacles, flat roofs covered with booths of palm branches, the Temple in the distance, no people, wide shot with space for characters
+
+nshc28fondo-cenaculo. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a large upper room in first-century Jerusalem with oil lamps and a long low table, no people, wide shot with space for characters
+
+nshc28ficha-hermanos. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: the relatives of Jesus called his brothers: four Galilean men between 25 and 40, short beards, simple work tunics, skeptical faces
+
+nshc28ficha-santiago. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: James, called the brother of the Lord, Galilean man of about 45 with a long dark beard, white linen tunic, austere prayerful face
+
+nshc28ficha-maria. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: the Virgin Mary (use the reference image), simple blue mantle over a white veil
+
+nshc28ficha-anano. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: the high priest Ananus, man of about 50 with a black beard and rich priestly robes, cold proud face
