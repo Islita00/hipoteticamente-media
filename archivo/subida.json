@@ -1,12 +1,22 @@
 [
  {
-  "s": "muro-berlin-levantan",
-  "fecha": "2027-01-05",
+  "s": "hitler-cadaver-stalin",
+  "fecha": "2027-01-06",
+  "hora": "17:00",
+  "t": "Stalin encontró el cadáver de Hitler y dijo que seguía vivo",
+  "d": "Los soviéticos encontraron el cadáver de Hitler. Y aun así, Stalin decía a todo el mundo que seguía vivo. El 30 de abril de 1945, con el Ejército Rojo a pocas calles, Hitler se pegó un tiro en su búnker de Berlín. Eva Braun, con la que se había casado la víspera, tomó veneno.\n\nFotografías del Bundesarchiv (CC BY-SA 3.0 de) y de dominio público en Wikimedia Commons. No hay imágenes de los restos, de Magdeburgo ni del laboratorio: se ilustran con fotos de la Cancillería y de la época.",
+  "g": "hitler, stalin, búnker, segunda guerra mundial, historia",
+  "v": 71511678,
+  "m": 744591
+ },
+ {
+  "s": "laika",
+  "fecha": "2027-01-06",
   "hora": "20:00",
-  "t": "«Nadie tiene intención de levantar un muro»: lo hizo dos meses después",
-  "d": "«Nadie tiene intención de levantar un muro.» Lo dijo el líder de Alemania Oriental. Dos meses después, levantó el muro de Berlín. Tenía un problema: su país se quedaba vacío. Desde 1949 se habían marchado más de dos millones y medio de personas. Médicos, ingenieros, profesores.\n\nFotografías de archivos de EE. UU. (USIA, CIA, Casa Blanca; dominio público) y del Bundesarchiv (CC BY-SA 3.0 de) en Wikimedia Commons. No hay imagen del salto del guardia ni de las ventanas: se ilustran con la calle y la frontera de aquellos días.",
-  "g": "muro de berlín, kennedy, guerra fría, alemania, berlín",
-  "v": 77733503,
-  "m": 1021525
+  "t": "Laika: la perra que mandaron al espacio sin billete de vuelta",
+  "d": "La Unión Soviética puso en órbita al primer ser vivo sabiendo que no iba a volver. Era una perra callejera de Moscú: Laika. El 4 de octubre de 1957, el Sputnik había asustado a Estados Unidos. Nikita Jrushchov quería otro golpe enseguida.\n\nFotografías de Wikimedia Commons (CC BY 4.0, CC BY-SA y dominio público): Laika, Belka y Strelka, piezas de museo y la maqueta del Sputnik 2. La Tierra y Baikonur son fotos de la NASA de otras misiones.",
+  "g": "laika, sputnik, unión soviética, carrera espacial, guerra fría",
+  "v": 75700211,
+  "m": 864641
  }
 ]
