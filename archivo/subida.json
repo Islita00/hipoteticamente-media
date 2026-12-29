@@ -1,22 +1,132 @@
 [
  {
-  "s": "trotski-mexico",
-  "fecha": "2027-01-10",
-  "hora": "17:00",
-  "t": "El español que mató a Trotski en México por orden de Stalin",
-  "d": "Stalin mandó matar a su peor enemigo al otro lado del mundo, en México. El asesino era un español. Su enemigo se llamaba León Trotski. Había fundado el Ejército Rojo, pero perdió la lucha por el poder y Stalin lo echó del país.\n\nFotografías de Wikimedia Commons (dominio público, CC BY y CC BY-SA). El piolet es una pieza de exposición. No hay imágenes del atentado.",
-  "g": "trotski, stalin, méxico, ramón mercader, historia",
-  "v": 77740987,
-  "m": 921951
+  "s": "urss-luna",
+  "fecha": "2027-01-13",
+  "hora": "20:00",
+  "t": "Por qué la Unión Soviética nunca llegó a la Luna",
+  "d": "La Unión Soviética tenía su propio cohete para llevar un hombre a la Luna. Lo lanzó cuatro veces. Las cuatro falló. A principios de los años sesenta, los soviéticos iban por delante. Habían lanzado el primer satélite, el primer hombre y el primer paseo espacial.\n\nFotografías de archivo y de museo en Wikimedia Commons; el esquema es del conjunto lunar del N1. No hay foto libre del cohete N1 ni de Koroliov.",
+  "g": "unión soviética, luna, carrera espacial, guerra fría, por qué",
+  "v": 77746227,
+  "m": 813979
  },
  {
-  "s": "oswald-urss",
-  "fecha": "2027-01-10",
+  "s": "japon-urss",
+  "fecha": "2027-01-14",
+  "hora": "17:00",
+  "t": "Por qué Japón nunca atacó a Stalin, aunque Hitler se lo pidió",
+  "d": "Hitler le pidió a Japón que atacara a Stalin por la espalda. Japón nunca lo hizo. La razón estaba en unos combates de 1939, en la frontera de Mongolia.\n\nFotografías de archivo de Jaljin Gol, el pacto de 1941 y 1945 en Wikimedia Commons.",
+  "g": "japón, stalin, zhukov, segunda guerra mundial, por qué",
+  "v": 71820061,
+  "m": 1014886
+ },
+ {
+  "s": "operacion-northwoods",
+  "fecha": "2027-01-14",
   "hora": "20:00",
-  "t": "El hombre acusado de matar a Kennedy vivió en la Unión Soviética",
-  "d": "El hombre acusado de matar a Kennedy había desertado a la Unión Soviética cuatro años antes. Se llamaba Lee Harvey Oswald. En octubre de 1959, con 19 años, aquel exmarine estadounidense se presentó en Moscú.\n\nFotografías de Wikimedia Commons (dominio público, CC0, CC BY y CC BY-SA). El edificio de Minsk y la tumba son fotos actuales.",
-  "g": "kennedy, oswald, unión soviética, guerra fría, historia",
-  "v": 67451732,
-  "m": 862420
+  "t": "El plan del Pentágono para atentar en Estados Unidos y culpar a Cuba",
+  "d": "Los jefes militares de Estados Unidos propusieron atentar contra su propio país y echarle la culpa a Cuba. El plan se llamaba Operación Northwoods. Está fechado el 13 de marzo de 1962, marcado como alto secreto, y lo firmó el jefe del Estado Mayor Conjunto, el general Lyman Lemnitzer.\n\nDocumento original y fotografías oficiales de archivo (dominio público). El de Girón, Guantánamo (1952) y los misiles son de otras fechas del mismo conflicto.",
+  "g": "operación northwoods, kennedy, cuba, pentágono, guerra fría",
+  "v": 74345345,
+  "m": 807543
+ },
+ {
+  "s": "brasil-cobra-fuma",
+  "fecha": "2027-01-15",
+  "hora": "17:00",
+  "t": "Decían que antes fumaría una cobra que Brasil iría a la guerra",
+  "d": "Decían que antes fumaría una cobra que Brasil mandaría soldados a Europa. Y la cobra fumó. En agosto de 1942, un submarino alemán hundió varios barcos brasileños frente a su propia costa en pocos días. Murieron unas 600 personas.\n\nFotografías de la FEB y de archivo en Wikimedia Commons.",
+  "g": "brasil, latinoamérica, segunda guerra mundial, monte castello, historia",
+  "v": 75398923,
+  "m": 894107
+ },
+ {
+  "s": "ho-chi-minh-aliado",
+  "fecha": "2027-01-15",
+  "hora": "20:00",
+  "t": "Ho Chi Minh fue aliado de Estados Unidos antes de ser su enemigo",
+  "d": "Ho Chi Minh, el líder de Vietnam contra Estados Unidos, empezó siendo su aliado. Un sanitario estadounidense lo curó cuando estaba gravemente enfermo. Era julio de 1945. Japón ocupaba Indochina, y Estados Unidos buscaba quien le ayudara a combatirlo en la selva.\n\nFotografías de archivo en Wikimedia Commons; el mausoleo es actual. Giap con Ho y el telegrama son de fechas próximas.",
+  "g": "ho chi minh, vietnam, estados unidos, guerra fría, historia",
+  "v": 85381793,
+  "m": 1165422
+ },
+ {
+  "s": "hitler-bunker",
+  "fecha": "2027-01-16",
+  "hora": "17:00",
+  "t": "Hitler quiso dominar Europa y acabó bajo tierra",
+  "d": "Hitler quiso dominar Europa y acabó viviendo en un sótano de hormigón. El 16 de enero de 1945, con dos ejércitos enemigos acercándose, se instaló en su refugio de Berlín. Estaba bajo el jardín de la Cancillería, a unos 8 metros de profundidad. El techo tenía casi 3 metros de hormigón.\n\nFotografías del Bundesarchiv (CC BY-SA) y de archivo; no hay fotos del interior del búnker en uso.",
+  "g": "hitler, búnker, berlín, segunda guerra mundial, historia",
+  "v": 73343753,
+  "m": 741410
+ },
+ {
+  "s": "tito-stalin",
+  "fecha": "2027-01-16",
+  "hora": "20:00",
+  "t": "El comunista que desafió a Stalin y sobrevivió a sus asesinos",
+  "d": "Stalin quiso destruir a un líder comunista, y ese hombre lo sobrevivió casi treinta años. Se llamaba Josip Broz, pero el mundo lo conocía como Tito. Era un comunista convencido y gobernaba Yugoslavia con mano firme. En la Segunda Guerra Mundial mandó a los partisanos que plantaron cara a Hitler.\n\nFotografías de archivo en Wikimedia Commons; las de Goli Otok y la tumba son actuales.",
+  "g": "tito, stalin, yugoslavia, guerra fría, historia",
+  "v": 80960181,
+  "m": 1139104
+ },
+ {
+  "s": "wallenberg-stalin",
+  "fecha": "2027-01-17",
+  "hora": "17:00",
+  "t": "Salvó a miles de judíos y desapareció en manos de Stalin",
+  "d": "Salvó a miles de judíos de Hitler, y quien lo hizo desaparecer fue el ejército de Stalin. Se llamaba Raoul Wallenberg. Era un empresario sueco, y en julio de 1944 llegó a Budapest como diplomático. Tenía 31 años y ninguna experiencia diplomática.\n\nRetratos y memoriales en Wikimedia Commons; las fotos de monumentos son actuales y las de ejércitos y Stalin, de archivo.",
+  "g": "wallenberg, stalin, holocausto, budapest, historia",
+  "v": 75160213,
+  "m": 958638
+ },
+ {
+  "s": "che-guevara-bolivia",
+  "fecha": "2027-01-17",
+  "hora": "20:00",
+  "t": "El agente de la CIA que vio morir al Che Guevara",
+  "d": "Al Che Guevara lo capturaron vivo, y menos de un día después estaba muerto. Había sido uno de los jefes de la revolución cubana, junto a Fidel Castro. Después fue ministro y director del banco central. En 1965 salió de Cuba para llevar la revolución a otros países.\n\nFotografías de dominio público en Wikimedia Commons; las de Cuba y el Congo son de años anteriores.",
+  "g": "che guevara, bolivia, cia, cuba, historia",
+  "v": 65965447,
+  "m": 957868
+ },
+ {
+  "s": "kokura-nubes",
+  "fecha": "2027-01-18",
+  "hora": "17:00",
+  "t": "La ciudad que se salvó de la bomba atómica por unas nubes",
+  "d": "La bomba atómica que arrasó Nagasaki, en Japón, iba dirigida a otra ciudad. Se llamaba Kokura y tenía uno de los mayores arsenales del ejército japonés. Ya se había librado una vez. El 6 de agosto era objetivo de reserva, por si fallaba Hiroshima.\n\nFotografías oficiales de la misión y de archivo en Wikimedia Commons; no hay foto de Kokura ni de la campana.",
+  "g": "nagasaki, kokura, bomba atómica, japón, historia",
+  "v": 71570258,
+  "m": 924511
+ },
+ {
+  "s": "eichmann-argentina",
+  "fecha": "2027-01-18",
+  "hora": "20:00",
+  "t": "El organizador del Holocausto que vivía tranquilo en Argentina",
+  "d": "Uno de los grandes organizadores del exterminio de Hitler vivía tranquilo en Argentina, como un vecino más. Se llamaba Adolf Eichmann. Había organizado las deportaciones de judíos hacia los campos de la muerte. Desde su oficina en las SS, decidía horarios, trenes y destinos para millones de personas.\n\nFotografías del juicio y documentos de dominio público; no hay fotos de la captura ni de Argentina.",
+  "g": "eichmann, mossad, argentina, holocausto, historia",
+  "v": 70318690,
+  "m": 916695
+ },
+ {
+  "s": "operacion-mincemeat",
+  "fecha": "2027-01-19",
+  "hora": "17:00",
+  "t": "El cadáver que engañó a Hitler apareció en España",
+  "d": "Un muerto que apareció en las playas de España engañó al mismísimo Hitler. Era el comandante británico William Martin. Llevaba un maletín encadenado, lleno de documentos secretos. Pero el comandante Martin nunca existió.\n\nFotografías del Imperial War Museum y de archivo en Wikimedia Commons; la lápida es la de Huelva.",
+  "g": "hitler, españa, huelva, operación mincemeat, historia",
+  "v": 69966709,
+  "m": 756593
+ },
+ {
+  "s": "praga-1968",
+  "fecha": "2027-01-19",
+  "hora": "20:00",
+  "t": "Medio millón de soldados contra un país que quería ser libre",
+  "d": "La Unión Soviética invadió con tanques a uno de sus propios aliados. Checoslovaquia era comunista y formaba parte del mismo bloque que los invasores. Su gobierno no había pedido abandonarlo. En enero de 1968, Alexander Dubček tomó el mando del partido.\n\nFotografías de 1968 (CIA, dominio público) y de archivo en Wikimedia Commons; la placa y el Dubček de 1990 son posteriores.",
+  "g": "primavera de praga, checoslovaquia, urss, jan palach, guerra fría",
+  "v": 76559696,
+  "m": 1025335
  }
 ]
