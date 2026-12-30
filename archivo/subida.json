@@ -1,12 +1,52 @@
 [
  {
-  "s": "chile-1973",
-  "fecha": "2027-01-25",
+  "s": "por-que-hitler-no-invadio-suecia",
+  "fecha": "2027-01-26",
+  "hora": "17:00",
+  "t": "Por qué Hitler invadió media Europa y dejó en paz a Suecia",
+  "d": "Hitler invadió media Europa, pero a Suecia la dejó en paz porque así le salía más rentable. Suecia se declaró neutral en 1939. No había peleado en una guerra desde 1814. Pero tenía algo que Alemania necesitaba con desesperación: mineral de hierro.\n\nFotografías del Bundesarchiv, de museos nórdicos y de archivo en Wikimedia Commons; la vista de Kiruna es actual.",
+  "g": "hitler, suecia, segunda guerra mundial, neutralidad, hierro",
+  "v": 69170349,
+  "m": 857943
+ },
+ {
+  "s": "arbol-dmz",
+  "fecha": "2027-01-26",
   "hora": "20:00",
-  "t": "El día que Chile bombardeó a su propio presidente",
-  "d": "El general Pinochet llegó al poder bombardeando el palacio presidencial de su propio país. Allí estaba Salvador Allende, un socialista marxista que había ganado las elecciones de 1970. No tenía mayoría absoluta, y el Congreso tuvo que confirmarlo. En Washington no lo querían. El presidente Nixon ordenó impedir que gobernara. Temía que Chile siguiera el camino de Cuba.\n\nFotografías de la Biblioteca del Congreso Nacional de Chile (CC BY) y archivos de EE. UU.; los lentes y el muro de fotos son de museo.",
-  "g": "chile, pinochet, allende, cia, guerra fría",
-  "v": 77389021,
-  "m": 840532
+  "t": "El árbol que casi provoca otra guerra de Corea",
+  "d": "Estados Unidos mandó bombarderos B-52 para ayudar a cortar un árbol en Corea. El árbol era un álamo de unos 30 metros, en la zona que separa las dos Coreas. Era el punto más vigilado de la frontera. Sus hojas tapaban la vista entre dos puestos de vigilancia de las Naciones Unidas.\n\nFotografías del Ejército de EE. UU. en Wikimedia Commons; el hacha, el monumento y la placa son fotos actuales.",
+  "g": "corea del norte, guerra fría, operación paul bunyan, zona desmilitarizada, b-52",
+  "v": 90576239,
+  "m": 982652
+ },
+ {
+  "s": "auschwitz-liberacion",
+  "fecha": "2027-01-27",
+  "hora": "17:00",
+  "t": "Lo que los soldados de Stalin encontraron en Auschwitz",
+  "d": "Cuando los soldados de Stalin llegaron a Auschwitz, la mayoría de los prisioneros ya no estaba allí. Era el 27 de enero de 1945. El Ejército Rojo avanzaba por Polonia hacia Alemania. Desde 1940, los nazis habían enviado a ese lugar a cerca de 1,3 millones de personas, sobre todo judíos.\n\nFotografías de 1944 y 1945 y del Bundesarchiv en Wikimedia Commons; las de barracones son actuales y parte de las soviéticas se tomaron días después de la liberación.",
+  "g": "auschwitz, holocausto, ejército rojo, segunda guerra mundial, historia",
+  "v": 80658159,
+  "m": 905932
+ },
+ {
+  "s": "u2-gary-powers",
+  "fecha": "2027-01-27",
+  "hora": "20:00",
+  "t": "La mentira de Eisenhower que el piloto vivo destapó",
+  "d": "El presidente Eisenhower mintió al mundo porque creía que su piloto estaba muerto. El piloto se llamaba Gary Powers y trabajaba para la CIA. Antes había sido piloto de la Fuerza Aérea. Volaba un U-2, un avión espía capaz de subir a más de 20 kilómetros de altura.\n\nFotografías de la CIA, la NASA, RIA Novosti y el Bundesarchiv en Wikimedia Commons; el misil, los restos y la postal del puente son de museo y de archivo.",
+  "g": "u-2, gary powers, eisenhower, jruschov, guerra fría",
+  "v": 71253611,
+  "m": 901384
+ },
+ {
+  "s": "por-que-hitler-no-invadio-inglaterra",
+  "fecha": "2027-01-28",
+  "hora": "17:00",
+  "t": "Por qué Hitler nunca llegó a invadir Inglaterra",
+  "d": "Hitler había aplastado a Francia en 6 semanas, pero no se atrevió a cruzar 34 kilómetros de mar. En el verano de 1940, solo Gran Bretaña seguía en pie frente a él. Su ejército acababa de escapar de Dunkerque. Había dejado en las playas casi todos sus tanques y cañones.\n\nFotografías del Imperial War Museum, el Bundesarchiv y de archivo en Wikimedia Commons.",
+  "g": "hitler, inglaterra, león marino, batalla de inglaterra, churchill",
+  "v": 81662630,
+  "m": 975222
  }
 ]
