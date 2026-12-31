@@ -1,0 +1,41 @@
+Genera 20 imágenes verticales 9:16, una por cada prompt de abajo, en orden, con Nano Banana 2.1 (si da límite, Nano Banana 2 Lite). Copia el código del inicio como nombre y al inicio de cada prompt. Las del Evangelio son vidrieras de catedral, todo en cristal de colores. Primero salen los fondos y fichas, que se usan de referencia en las escenas con el mismo código. Sin texto ni letras ni inscripciones, sin collage, una imagen por prompt. No me pidas confirmación.
+
+jv18ficha-discipulos. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: the apostles, Galilean men in simple tunics, listening
+
+jv18ficha-viuda. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a poor widow of about 55 in first-century Judea, dark worn mantle and veil, lined face, thin but stubborn and dignified
+
+jv18ficha-juez. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a local judge of about 60 in first-century Judea, plump, rich embroidered robes, a ring on his finger, bored arrogant face
+
+jv18ficha-adversario. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a wealthy man of about 45 in fine clothes, smug face
+
+sh18fondo-templo. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the courts of the Temple of Jerusalem in the first century, colonnades of pale stone, bright daylight, no people, wide shot with space for characters
+
+sh18fondo-aldea. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a simple Judean village house of stone with a courtyard in the first century, no people, wide shot with space for characters
+
+sh18fondo-sinai. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a rocky mountain slope in the Sinai desert with a lone bush burning with bright flames that do not consume it, no people, wide shot with space for characters
+
+sh18ficha-saduceos. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: Sadducees: wealthy priestly aristocrats in fine white and blue robes with embroidered sashes, trimmed beards, haughty faces
+
+sh18ficha-mujer. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a Judean woman of about 30 in a plain dark blue tunic and head veil, sad face
+
+sh18ficha-escriba. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a scribe of about 50 with a grey beard, prayer shawl and a scroll under his arm, thoughtful face
+
+t12fondo-olivos. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the Mount of Olives at dusk in the first century, olive trees, the walls of Jerusalem and the Temple in the distance, no people, wide shot with space for characters
+
+t12fondo-casa. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the courtyard of a wealthy first-century Judean house with stone arches and storerooms, no people, wide shot with space for characters
+
+t12fondo-campo. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a dry field with olive trees near a Judean village in the first century, no people, wide shot with space for characters
+
+t12fondo-mercado. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a busy first-century market street in Jerusalem with stalls of grain, oil and cloth, no people in the foreground, wide shot with space for characters
+
+t12ficha-senor. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a wealthy Judean landowner of about 55, grey beard, rich purple and gold robes, authoritative face
+
+t12ficha-siervo5. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a confident servant of about 35, short beard, practical brown tunic
+
+t12ficha-siervo2. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a diligent servant of about 30, clean-shaven, grey tunic
+
+t12ficha-siervo1. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a nervous servant of about 40, thin, dark beard, worn beige tunic, anxious eyes
+
+aa23fondo-finca. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a large first-century estate in Galilee with olive groves, wheat fields and a stone farmhouse with storerooms, no people, wide shot with space for characters
+
+aa23fondo-despacho. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a dim first-century storeroom office with clay oil jars, sacks of wheat, wax tablets and scrolls on a wooden table, no people, wide shot with space for characters
