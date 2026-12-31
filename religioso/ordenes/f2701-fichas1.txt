@@ -1,0 +1,41 @@
+Genera 20 imágenes verticales 9:16, una por cada prompt de abajo, en orden, con Nano Banana 2.1 (si da límite, Nano Banana 2 Lite). Copia el código del inicio como nombre y al inicio de cada prompt. Las del Evangelio son vidrieras de catedral, todo en cristal de colores. Primero salen los fondos y fichas, que se usan de referencia en las escenas con el mismo código. Sin texto ni letras ni inscripciones, sin collage, una imagen por prompt. No me pidas confirmación.
+
+cqmu22fondo-betania. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the village of Bethany on the slope of the Mount of Olives in the first century, a rock tomb with its stone rolled away, no people, wide shot with space for characters
+
+cqmu22fondo-sanedrin. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the council hall of the Sanhedrin in first-century Jerusalem, stone benches in a half circle, oil lamps, columns, no people, wide shot with space for characters
+
+cqmu22fondo-efrain. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a small village of Ephraim on dry hills at the edge of the Judean desert, olive trees and stone houses, no people, wide shot with space for characters
+
+cqmu22fondo-templo. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the courts of the Temple of Jerusalem before Passover, colonnades and crowds of pilgrims far away, no people in the foreground, wide shot with space for characters
+
+cqmu22ficha-caifas. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: Caiaphas, high priest of about 50, black beard, white linen robes with a blue and gold mantle and a turban, shrewd cold face
+
+cqmu22ficha-consejo. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: members of the Sanhedrin: elderly priests and Pharisees in fine robes and prayer shawls, worried faces
+
+cqmu22ficha-lazaro. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: Lazarus, Judean man of about 35 with a short beard, pale but healthy, plain tunic
+
+cqmu22ficha-discipulos. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: the apostles, Galilean men in simple tunics
+
+dj16fondo-olivos. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the Mount of Olives at dusk in the first century, olive trees and stone terraces, Jerusalem and its Temple across the valley, no people, wide shot with space for characters
+
+dj16fondo-aldea. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a first-century village street at night lit only by moonlight, stone houses with closed doors, no people, wide shot with space for characters
+
+dj16fondo-casa. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the courtyard gate of a large first-century house decorated for a wedding with garlands, warm light inside, no people, wide shot with space for characters
+
+dj16fondo-mercado. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a closed first-century village market at midnight, shuttered stalls and empty oil jars, no people, wide shot with space for characters
+
+dj16ficha-discipulos. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: the apostles, Galilean men in simple tunics, listening
+
+dj16ficha-previsoras. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: five young women of about 16 in festive light-colored first-century dresses and veils, each holding a burning torch-lamp and a small clay flask of oil
+
+dj16ficha-descuidadas. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: five young women of about 16 in festive first-century dresses and veils holding torch-lamps that are going out, no flasks
+
+dj16ficha-esposo. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. Character sheet, full body, front view, neutral background: a bridegroom of the first century, young man in a fine white robe with a garland, seen mostly from behind or in silhouette
+
+jv18fondo-puerta. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the gate of a first-century Judean town where judges sat, stone benches under an arch, a busy square, no people in the foreground, wide shot with space for characters
+
+jv18fondo-casa. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the poor one-room house of a widow in first-century Judea, a clay lamp, a loom and an empty jar, no people, wide shot with space for characters
+
+jv18fondo-sala. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. the house of a wealthy local judge in first-century Judea, cushions, a low table with scrolls and a bowl of fruit, no people, wide shot with space for characters
+
+jv18fondo-camino. Classic hand-drawn 2D feature animation, clean ink lines, cel shading, epic painted backgrounds, biblical epic mood, vertical, no text. a road in Judea with the disciples resting under a tree in the afternoon, hills behind, no people in the foreground, wide shot with space for characters
