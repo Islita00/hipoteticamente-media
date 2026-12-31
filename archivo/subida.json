@@ -1,52 +1,62 @@
 [
  {
-  "s": "por-que-hitler-no-invadio-suecia",
-  "fecha": "2027-01-26",
-  "hora": "17:00",
-  "t": "Por qué Hitler invadió media Europa y dejó en paz a Suecia",
-  "d": "Hitler invadió media Europa, pero a Suecia la dejó en paz porque así le salía más rentable. Suecia se declaró neutral en 1939. No había peleado en una guerra desde 1814. Pero tenía algo que Alemania necesitaba con desesperación: mineral de hierro.\n\nFotografías del Bundesarchiv, de museos nórdicos y de archivo en Wikimedia Commons; la vista de Kiruna es actual.",
-  "g": "hitler, suecia, segunda guerra mundial, neutralidad, hierro",
-  "v": 69170349,
-  "m": 857943
- },
- {
-  "s": "arbol-dmz",
-  "fecha": "2027-01-26",
-  "hora": "20:00",
-  "t": "El árbol que casi provoca otra guerra de Corea",
-  "d": "Estados Unidos mandó bombarderos B-52 para ayudar a cortar un árbol en Corea. El árbol era un álamo de unos 30 metros, en la zona que separa las dos Coreas. Era el punto más vigilado de la frontera. Sus hojas tapaban la vista entre dos puestos de vigilancia de las Naciones Unidas.\n\nFotografías del Ejército de EE. UU. en Wikimedia Commons; el hacha, el monumento y la placa son fotos actuales.",
-  "g": "corea del norte, guerra fría, operación paul bunyan, zona desmilitarizada, b-52",
-  "v": 90576239,
-  "m": 982652
- },
- {
-  "s": "auschwitz-liberacion",
-  "fecha": "2027-01-27",
-  "hora": "17:00",
-  "t": "Lo que los soldados de Stalin encontraron en Auschwitz",
-  "d": "Cuando los soldados de Stalin llegaron a Auschwitz, la mayoría de los prisioneros ya no estaba allí. Era el 27 de enero de 1945. El Ejército Rojo avanzaba por Polonia hacia Alemania. Desde 1940, los nazis habían enviado a ese lugar a cerca de 1,3 millones de personas, sobre todo judíos.\n\nFotografías de 1944 y 1945 y del Bundesarchiv en Wikimedia Commons; las de barracones son actuales y parte de las soviéticas se tomaron días después de la liberación.",
-  "g": "auschwitz, holocausto, ejército rojo, segunda guerra mundial, historia",
-  "v": 80658159,
-  "m": 905932
- },
- {
-  "s": "u2-gary-powers",
-  "fecha": "2027-01-27",
-  "hora": "20:00",
-  "t": "La mentira de Eisenhower que el piloto vivo destapó",
-  "d": "El presidente Eisenhower mintió al mundo porque creía que su piloto estaba muerto. El piloto se llamaba Gary Powers y trabajaba para la CIA. Antes había sido piloto de la Fuerza Aérea. Volaba un U-2, un avión espía capaz de subir a más de 20 kilómetros de altura.\n\nFotografías de la CIA, la NASA, RIA Novosti y el Bundesarchiv en Wikimedia Commons; el misil, los restos y la postal del puente son de museo y de archivo.",
-  "g": "u-2, gary powers, eisenhower, jruschov, guerra fría",
-  "v": 71253611,
-  "m": 901384
- },
- {
-  "s": "por-que-hitler-no-invadio-inglaterra",
+  "s": "tuneles-cu-chi",
   "fecha": "2027-01-28",
+  "hora": "20:00",
+  "t": "La ciudad bajo tierra que Estados Unidos no pudo destruir",
+  "d": "Estados Unidos levantó una gran base militar en Vietnam junto a los túneles de su enemigo. Estaban en Cu Chi, un distrito a las afueras de Saigón, la capital de Vietnam del Sur. Los primeros tramos se cavaron en la guerra contra Francia. Después, el Vietcong los amplió a mano. Cavaban con herramientas sencillas, tramo a tramo.\n\nFotografías del Ejército de EE. UU. (NARA), el Australian War Memorial y Wikimedia Commons; las de los túneles turísticos son actuales.",
+  "g": "vietnam, túneles de cu chi, vietcong, ratas de túnel, guerra fría",
+  "v": 84107234,
+  "m": 1011261
+ },
+ {
+  "s": "rommel-suicidio",
+  "fecha": "2027-01-29",
   "hora": "17:00",
-  "t": "Por qué Hitler nunca llegó a invadir Inglaterra",
-  "d": "Hitler había aplastado a Francia en 6 semanas, pero no se atrevió a cruzar 34 kilómetros de mar. En el verano de 1940, solo Gran Bretaña seguía en pie frente a él. Su ejército acababa de escapar de Dunkerque. Había dejado en las playas casi todos sus tanques y cañones.\n\nFotografías del Imperial War Museum, el Bundesarchiv y de archivo en Wikimedia Commons.",
-  "g": "hitler, inglaterra, león marino, batalla de inglaterra, churchill",
-  "v": 81662630,
-  "m": 975222
+  "t": "Hitler obligó a su general favorito a envenenarse",
+  "d": "Hitler obligó a su general más famoso a envenenarse, y después le organizó un funeral de héroe. Se llamaba Erwin Rommel. En el norte de África se ganó un apodo: el Zorro del Desierto. Sus victorias con los tanques lo hicieron célebre.\n\nFotografías del Bundesarchiv (CC BY-SA 3.0 DE) y de Wikimedia Commons; el monolito de Herrlingen es actual.",
+  "g": "rommel, hitler, zorro del desierto, segunda guerra mundial, operación valquiria",
+  "v": 75924637,
+  "m": 899885
+ },
+ {
+  "s": "petrov-1983",
+  "fecha": "2027-01-29",
+  "hora": "20:00",
+  "t": "El hombre que no creyó el ataque nuclear de Estados Unidos",
+  "d": "La Unión Soviética vio venir 5 misiles nucleares de Estados Unidos, y un oficial decidió no creerlo. Se llamaba Stanislav Petrov. Era teniente coronel de las fuerzas de defensa aérea. El mundo vivía uno de los momentos más tensos de la Guerra Fría. El presidente Ronald Reagan había llamado a la Unión Soviética imperio del mal.\n\nFotografías del Departamento de Defensa de EE. UU., la Casa Blanca, RIA Novosti y Wikimedia Commons; el lanzamiento es una prueba de un misil Minuteman.",
+  "g": "petrov, unión soviética, guerra nuclear, guerra fría, 1983",
+  "v": 79385966,
+  "m": 700970
+ },
+ {
+  "s": "wilhelm-gustloff",
+  "fecha": "2027-01-30",
+  "hora": "17:00",
+  "t": "El naufragio seis veces peor que el Titanic",
+  "d": "El peor naufragio de la historia no fue el del Titanic, sino uno seis veces más mortífero que casi nadie recuerda. El barco se llamaba Wilhelm Gustloff. Los nazis lo estrenaron como crucero de vacaciones para trabajadores. Lleva el nombre de un dirigente nazi asesinado en Suiza.\n\nFotografías del Bundesarchiv (CC BY-SA 3.0 DE) y de Wikimedia Commons; no hay imágenes reales del hundimiento, la maqueta y el ojo de buey son de museo.",
+  "g": "wilhelm gustloff, naufragio, titanic, submarino soviético, segunda guerra mundial",
+  "v": 74821023,
+  "m": 800957
+ },
+ {
+  "s": "guatemala-1954",
+  "fecha": "2027-01-30",
+  "hora": "20:00",
+  "t": "La CIA, los plátanos y el presidente que derribó",
+  "d": "La CIA derribó a un presidente elegido en las urnas, y en el fondo había un pleito por plantaciones de plátanos. Jacobo Árbenz, un militar, había ganado las elecciones de Guatemala y asumió el cargo en 1951. Sucedía a otro presidente elegido, tras la revolución de 1944. Buena parte de la tierra estaba en muy pocas manos, mientras millones de campesinos apenas tenían nada.\n\nFotografías históricas en dominio público de Guatemala y Estados Unidos (Wikimedia Commons); el paisaje es actual.",
+  "g": "guatemala, cia, árbenz, united fruit, guerra fría",
+  "v": 71621067,
+  "m": 801969
+ },
+ {
+  "s": "yakov-hijo-stalin",
+  "fecha": "2027-01-31",
+  "hora": "17:00",
+  "t": "Stalin se negó a salvar a su propio hijo de los nazis",
+  "d": "Stalin tuvo en su mano sacar a su propio hijo de un campo nazi, y se negó. El hijo se llamaba Yakov. Su madre murió cuando él era un bebé, y creció lejos de su padre. Se crió en Georgia con sus tías, y no llegó a Moscú hasta los 14 años.\n\nFotografías y octavillas alemanas y soviéticas en dominio público y del Bundesarchiv (CC BY-SA 3.0 DE); el campo de Sachsenhausen es actual.",
+  "g": "stalin, yakov, paulus, stalingrado, segunda guerra mundial",
+  "v": 73420671,
+  "m": 930825
  }
 ]
