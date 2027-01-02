@@ -1,62 +1,342 @@
 [
  {
-  "s": "tuneles-cu-chi",
+  "s": "collins-el-mas-solo",
+  "fecha": "2027-01-22",
+  "hora": "23:00",
+  "t": "El astronauta más solo estaba detrás de la Luna",
+  "d": "Armstrong y Aldrin pisaban la Luna. Michael Collins daba vueltas a su alrededor, completamente solo. Cada vez que pasaba por detrás, perdía la radio durante 47 minutos. No podía ver ni oír a nadie. Él dijo que no sintió miedo, sino casi euforia.",
+  "g": "michael collins, apolo 11, nasa, carrera espacial, historia",
+  "v": 6521976,
+  "m": 544320
+ },
+ {
+  "s": "conrad-apuesta-fallaci",
+  "fecha": "2027-01-23",
+  "hora": "23:00",
+  "t": "Sus primeras palabras en la Luna eran una apuesta",
+  "d": "La periodista Oriana Fallaci creía que la NASA dictaba las frases a sus astronautas. Según contó Pete Conrad, le apostó 500 dólares a que no. Al pisar la Luna en el Apolo 12, soltó: «Puede que fuera un paso pequeño para Neil, pero para mí ha sido largo».\n\nFoto del Apolo 12: astronauta bajando la escalera del módulo lunar.",
+  "g": "pete conrad, apolo 12, oriana fallaci, carrera espacial, historia",
+  "v": 6912185,
+  "m": 665904
+ },
+ {
+  "s": "aldrin-rotulador",
+  "fecha": "2027-01-24",
+  "hora": "23:00",
+  "t": "Un rotulador ayudó a despegar de la Luna",
+  "d": "En la Luna, Buzz Aldrin vio que un interruptor que armaba el motor para volver a casa se había roto y soltado del panel. Sin él el motor no recibía corriente. Aldrin metió la punta de un rotulador en el hueco, presionó, y el circuito volvió a funcionar.",
+  "g": "buzz aldrin, apolo 11, luna, carrera espacial, historia",
+  "v": 6604611,
+  "m": 1030293
+ },
+ {
+  "s": "surveyor3-apolo12",
+  "fecha": "2027-01-25",
+  "hora": "23:00",
+  "t": "Fueron a la Luna a visitar otra nave",
+  "d": "En 1967, la sonda Surveyor 3 se quedó sola en la Luna. Dos años y medio después, los astronautas del Apolo 12 aterrizaron cerca de ella. Caminaron hasta la sonda, le quitaron la cámara y otras piezas y se las trajeron a la Tierra.",
+  "g": "surveyor 3, apolo 12, nasa, carrera espacial, historia",
+  "v": 6837140,
+  "m": 841708
+ },
+ {
+  "s": "mariner4-lapices",
+  "fecha": "2027-01-26",
+  "hora": "23:00",
+  "t": "La primera imagen de Marte se coloreó a mano",
+  "d": "La sonda Mariner 4 envió desde Marte la primera imagen de cerca. La imagen oficial tardaba en procesarse. Los ingenieros no esperaron: pegaron las tiras de números sobre un tablero y las colorearon a mano con pinturas al pastel. Así se vio Marte por primera vez.",
+  "g": "mariner 4, marte, jpl, carrera espacial, historia",
+  "v": 3762954,
+  "m": 1004467
+ },
+ {
+  "s": "young-salto-saludo",
+  "fecha": "2027-01-27",
+  "hora": "23:00",
+  "t": "El saludo militar más famoso fue dando un salto",
+  "d": "John Young quería una foto saludando a la bandera. No se quedó quieto: saltó y saludó en el aire. Su compañero Charlie Duke disparó justo a tiempo. La gravedad de la Luna, seis veces menor, hizo el resto. Y lo hizo dos veces seguidas.",
+  "g": "john young, apolo 16, luna, carrera espacial, historia",
+  "v": 7533622,
+  "m": 870993
+ },
+ {
+  "s": "fallen-astronaut",
   "fecha": "2027-01-28",
-  "hora": "20:00",
-  "t": "La ciudad bajo tierra que Estados Unidos no pudo destruir",
-  "d": "Estados Unidos levantó una gran base militar en Vietnam junto a los túneles de su enemigo. Estaban en Cu Chi, un distrito a las afueras de Saigón, la capital de Vietnam del Sur. Los primeros tramos se cavaron en la guerra contra Francia. Después, el Vietcong los amplió a mano. Cavaban con herramientas sencillas, tramo a tramo.\n\nFotografías del Ejército de EE. UU. (NARA), el Australian War Memorial y Wikimedia Commons; las de los túneles turísticos son actuales.",
-  "g": "vietnam, túneles de cu chi, vietcong, ratas de túnel, guerra fría",
-  "v": 84107234,
-  "m": 1011261
+  "hora": "23:00",
+  "t": "En la Luna hay un monumento a los astronautas muertos",
+  "d": "En la Luna hay una figura de aluminio de 8,5 centímetros, tumbada en el polvo. A su lado, una placa con 14 nombres: astronautas estadounidenses y cosmonautas soviéticos muertos. El comandante del Apolo 15 la dejó allí sin anunciarlo, en plena Guerra Fría.",
+  "g": "fallen astronaut, apolo 15, luna, carrera espacial, historia",
+  "v": 5044211,
+  "m": 1167496
  },
  {
-  "s": "rommel-suicidio",
+  "s": "apolo11-cuarentena",
   "fecha": "2027-01-29",
-  "hora": "17:00",
-  "t": "Hitler obligó a su general favorito a envenenarse",
-  "d": "Hitler obligó a su general más famoso a envenenarse, y después le organizó un funeral de héroe. Se llamaba Erwin Rommel. En el norte de África se ganó un apodo: el Zorro del Desierto. Sus victorias con los tanques lo hicieron célebre.\n\nFotografías del Bundesarchiv (CC BY-SA 3.0 DE) y de Wikimedia Commons; el monolito de Herrlingen es actual.",
-  "g": "rommel, hitler, zorro del desierto, segunda guerra mundial, operación valquiria",
-  "v": 75924637,
-  "m": 899885
+  "hora": "23:00",
+  "t": "Volvieron de la Luna y los encerraron",
+  "d": "Volvieron de la Luna como héroes y los encerraron. Se temía que trajeran gérmenes desconocidos. El presidente Nixon tuvo que saludarlos a través de un cristal. Armstrong, Aldrin y Collins pasaron más de dos semanas aislados. No encontraron ni un solo microbio lunar.",
+  "g": "apolo 11, cuarentena, nixon, carrera espacial, historia",
+  "v": 5928983,
+  "m": 1055029
  },
  {
-  "s": "petrov-1983",
-  "fecha": "2027-01-29",
-  "hora": "20:00",
-  "t": "El hombre que no creyó el ataque nuclear de Estados Unidos",
-  "d": "La Unión Soviética vio venir 5 misiles nucleares de Estados Unidos, y un oficial decidió no creerlo. Se llamaba Stanislav Petrov. Era teniente coronel de las fuerzas de defensa aérea. El mundo vivía uno de los momentos más tensos de la Guerra Fría. El presidente Ronald Reagan había llamado a la Unión Soviética imperio del mal.\n\nFotografías del Departamento de Defensa de EE. UU., la Casa Blanca, RIA Novosti y Wikimedia Commons; el lanzamiento es una prueba de un misil Minuteman.",
-  "g": "petrov, unión soviética, guerra nuclear, guerra fría, 1983",
-  "v": 79385966,
-  "m": 700970
- },
- {
-  "s": "wilhelm-gustloff",
+  "s": "blue-marble",
   "fecha": "2027-01-30",
-  "hora": "17:00",
-  "t": "El naufragio seis veces peor que el Titanic",
-  "d": "El peor naufragio de la historia no fue el del Titanic, sino uno seis veces más mortífero que casi nadie recuerda. El barco se llamaba Wilhelm Gustloff. Los nazis lo estrenaron como crucero de vacaciones para trabajadores. Lleva el nombre de un dirigente nazi asesinado en Suiza.\n\nFotografías del Bundesarchiv (CC BY-SA 3.0 DE) y de Wikimedia Commons; no hay imágenes reales del hundimiento, la maqueta y el ojo de buey son de museo.",
-  "g": "wilhelm gustloff, naufragio, titanic, submarino soviético, segunda guerra mundial",
-  "v": 74821023,
-  "m": 800957
+  "hora": "23:00",
+  "t": "La canica azul que todo el mundo ha visto",
+  "d": "Camino de la Luna, la tripulación del Apolo 17 miró atrás y vio la Tierra entera iluminada por el Sol. A unos 29.000 kilómetros, hicieron una foto. La llamaron la canica azul. Es una de las imágenes más reproducidas de la historia.",
+  "g": "blue marble, apolo 17, la tierra, carrera espacial, historia",
+  "v": 6162251,
+  "m": 907350
  },
  {
-  "s": "guatemala-1954",
-  "fecha": "2027-01-30",
-  "hora": "20:00",
-  "t": "La CIA, los plátanos y el presidente que derribó",
-  "d": "La CIA derribó a un presidente elegido en las urnas, y en el fondo había un pleito por plantaciones de plátanos. Jacobo Árbenz, un militar, había ganado las elecciones de Guatemala y asumió el cargo en 1951. Sucedía a otro presidente elegido, tras la revolución de 1944. Buena parte de la tierra estaba en muy pocas manos, mientras millones de campesinos apenas tenían nada.\n\nFotografías históricas en dominio público de Guatemala y Estados Unidos (Wikimedia Commons); el paisaje es actual.",
-  "g": "guatemala, cia, árbenz, united fruit, guerra fría",
-  "v": 71621067,
-  "m": 801969
- },
- {
-  "s": "yakov-hijo-stalin",
+  "s": "explorer-1",
   "fecha": "2027-01-31",
-  "hora": "17:00",
-  "t": "Stalin se negó a salvar a su propio hijo de los nazis",
-  "d": "Stalin tuvo en su mano sacar a su propio hijo de un campo nazi, y se negó. El hijo se llamaba Yakov. Su madre murió cuando él era un bebé, y creció lejos de su padre. Se crió en Georgia con sus tías, y no llegó a Moscú hasta los 14 años.\n\nFotografías y octavillas alemanas y soviéticas en dominio público y del Bundesarchiv (CC BY-SA 3.0 DE); el campo de Sachsenhausen es actual.",
-  "g": "stalin, yakov, paulus, stalingrado, segunda guerra mundial",
-  "v": 73420671,
-  "m": 930825
+  "hora": "23:00",
+  "t": "El satélite que descubrió un anillo de radiación",
+  "d": "La Unión Soviética ya tenía dos satélites. Estados Unidos respondió con Explorer 1, que pesaba apenas 14 kilos. Al subir, su contador de radiación se quedó mudo: estaba saturado por una radiación intensa. Acababa de descubrir los cinturones de Van Allen, que rodean la Tierra.",
+  "g": "explorer 1, van allen, satelite, carrera espacial, historia",
+  "v": 5902521,
+  "m": 975115
+ },
+ {
+  "s": "columbia-2003",
+  "fecha": "2027-02-01",
+  "hora": "23:00",
+  "t": "Un trozo de espuma condenó al Columbia",
+  "d": "A los 81,7 segundos del despegue, un trozo de espuma aislante golpeó el ala del Columbia. En tierra lo vieron y creyeron que no era grave. Dieciséis días después, al volver, el calor entró por ese agujero. Murieron sus siete astronautas.",
+  "g": "columbia, transbordador, nasa, carrera espacial, historia",
+  "v": 4760989,
+  "m": 788429
+ },
+ {
+  "s": "disco-de-oro-voyager",
+  "fecha": "2027-02-02",
+  "hora": "23:00",
+  "t": "Hay un disco de la Tierra viajando entre las estrellas",
+  "d": "En 1977, la NASA metió en las sondas Voyager un disco dorado. Lleva saludos en 55 idiomas, el canto de las ballenas, risas, Bach y Chuck Berry. Es un mensaje para quien lo encuentre. Una de las sondas ya viaja entre las estrellas.",
+  "g": "voyager, disco de oro, carl sagan, carrera espacial, historia",
+  "v": 7293424,
+  "m": 696800
+ },
+ {
+  "s": "luna-9",
+  "fecha": "2027-02-03",
+  "hora": "23:00",
+  "t": "Los británicos publicaron antes la foto soviética",
+  "d": "La soviética Luna 9 se posó suavemente en la Luna y empezó a enviar fotos. En Inglaterra, Jodrell Bank captó la señal y reconoció el formato de los periódicos. El Daily Express les llevó un receptor y las fotos salieron antes que en Moscú.",
+  "g": "luna 9, union sovietica, jodrell bank, carrera espacial, historia",
+  "v": 3450048,
+  "m": 415722
+ },
+ {
+  "s": "rover-cinta-americana",
+  "fecha": "2027-02-04",
+  "hora": "23:00",
+  "t": "Arreglaron un coche en la Luna con cinta y mapas",
+  "d": "En el Apolo 17, a Gene Cernan se le cayó un guardabarros del coche lunar. Sin él, las ruedas cubrían a los astronautas de polvo. La solución: cuatro mapas, cinta adhesiva y unas pinzas prestadas de la nave. El apaño funcionó en las dos caminatas que quedaban.",
+  "g": "apolo 17, rover lunar, cinta adhesiva, carrera espacial, historia",
+  "v": 6794911,
+  "m": 992716
+ },
+ {
+  "s": "arboles-lunares",
+  "fecha": "2027-02-05",
+  "hora": "23:00",
+  "t": "Hay árboles cuyas semillas dieron la vuelta a la Luna",
+  "d": "Mientras sus compañeros pisaban la Luna, Stuart Roosa la orbitaba con unas 500 semillas en su equipaje. De vuelta en la Tierra, las plantaron. Germinaron y dieron más de 400 árboles. Son los árboles lunares, y muchos se repartieron sin que nadie anotara dónde.\n\nLa foto muestra un árbol lunar del Apolo 14 plantado años después.",
+  "g": "arboles lunares, apolo 14, stuart roosa, carrera espacial, historia",
+  "v": 6427894,
+  "m": 1532993
+ },
+ {
+  "s": "mattingly-sarampion",
+  "fecha": "2027-02-06",
+  "hora": "23:00",
+  "t": "Se quedó en tierra por una enfermedad que nunca tuvo",
+  "d": "Tres días antes del despegue, Ken Mattingly fue apartado del Apolo 13: podía tener rubeola. Nunca enfermó. Cuando la nave sufrió una explosión, él estaba en Houston y ayudó a calcular cómo ahorrar energía para traer a sus compañeros de vuelta.\n\nControl de Misión durante el Apolo 13.",
+  "g": "ken mattingly, apolo 13, nasa, carrera espacial, historia",
+  "v": 5834362,
+  "m": 806186
+ },
+ {
+  "s": "sts1-primer-transbordador",
+  "fecha": "2027-02-07",
+  "hora": "23:00",
+  "t": "El transbordador voló por primera vez ya con gente",
+  "d": "Justo 20 años después de Gagarin, despegó el primer transbordador espacial, el Columbia. Nunca había volado al espacio, ni siquiera vacío. Dentro iban John Young y Robert Crippen. Dio la vuelta a la Tierra durante dos días y aterrizó como un avión.",
+  "g": "transbordador, columbia, sts-1, carrera espacial, historia",
+  "v": 6755092,
+  "m": 880439
+ },
+ {
+  "s": "nixon-discurso-desastre",
+  "fecha": "2027-02-08",
+  "hora": "23:00",
+  "t": "El discurso que Nixon tenía listo si no volvían de la Luna",
+  "d": "Nixon tenía listo un segundo discurso para el Apolo 11: el que leería si Armstrong y Aldrin no podían volver. Decía que el destino había querido que «descansaran en paz» en la Luna. Después, se cortaría la comunicación con ellos. Nunca hizo falta. Se descubrió 30 años más tarde.",
+  "g": "nixon, apolo 11, armstrong, luna, historia",
+  "v": 6856932,
+  "m": 616386
+ },
+ {
+  "s": "kittinger-salto",
+  "fecha": "2027-02-09",
+  "hora": "23:00",
+  "t": "Saltó desde 31 kilómetros de altura y ocultó una avería",
+  "d": "Joe Kittinger subió en globo hasta los 31 kilómetros de altura. Por el camino le falló un guante del traje y la mano se le hinchó al doble. No avisó, para que no cancelaran el salto. Y se tiró. Cayó durante más de cuatro minutos, a casi 1.000 kilómetros por hora.",
+  "g": "kittinger, salto, estratosfera, carrera espacial, historia",
+  "v": 3496478,
+  "m": 801049
+ },
+ {
+  "s": "neri-vela-tortillas",
+  "fecha": "2027-02-10",
+  "hora": "23:00",
+  "t": "El mexicano que llevó las tortillas al espacio",
+  "d": "Rodolfo Neri Vela, el primer mexicano en el espacio, pidió llevar tortillas. A la NASA le vinieron de maravilla. El pan suelta migas que flotan y se meten en los aparatos. La tortilla, no. Desde entonces, los astronautas las siguen comiendo en órbita.\n\nImagen de la misión STS-61-B.",
+  "g": "neri vela, méxico, tortillas, nasa, transbordador",
+  "v": 6409264,
+  "m": 911774
+ },
+ {
+  "s": "despegue-luna-apolo17",
+  "fecha": "2027-02-11",
+  "hora": "23:00",
+  "t": "Quién grabó el último despegue de la Luna",
+  "d": "No quedaba nadie en la Luna para grabar este despegue. La cámara la movía Ed Fendell desde Houston, a casi 400.000 kilómetros. La orden tardaba más de un segundo en llegar, así que tuvo que darla antes de tiempo, casi a ciegas. En las dos misiones anteriores no había salido.",
+  "g": "apolo 17, luna, despegue, nasa, historia",
+  "v": 6530230,
+  "m": 677460
+ },
+ {
+  "s": "dart-choque",
+  "fecha": "2027-02-12",
+  "hora": "23:00",
+  "t": "La NASA estrelló una nave contra un asteroide a propósito",
+  "d": "La NASA estrelló una nave contra un asteroide, a propósito. Iba a más de 22.000 kilómetros por hora. Estas son las últimas imágenes que mandó. Quería saber si se puede desviar una roca que venga hacia la Tierra. La órbita cambió 33 minutos. Había funcionado.\n\nImagen de Dimorphos compuesta con las últimas fotos de la cámara de DART (NASA/JHUAPL).",
+  "g": "dart, asteroide, nasa, dimorphos, espacio",
+  "v": 6361784,
+  "m": 812147
+ },
+ {
+  "s": "opportunity-bateria",
+  "fecha": "2027-02-13",
+  "hora": "23:00",
+  "t": "Iba a durar 90 días en Marte y aguantó casi 15 años",
+  "d": "El robot Opportunity iba a durar 90 días en Marte. Aguantó casi 15 años y recorrió 45 kilómetros, más que un maratón. En 2018, una tormenta de polvo tapó el Sol y lo dejó sin energía. La NASA lo llamó más de mil veces. Nunca contestó.\n\nLa sombra del propio rover Opportunity.",
+  "g": "opportunity, marte, nasa, robot, espacio",
+  "v": 5472140,
+  "m": 779751
+ },
+ {
+  "s": "apolo15-paracaidas",
+  "fecha": "2027-02-14",
+  "hora": "23:00",
+  "t": "Volvían de la Luna y un paracaídas falló",
+  "d": "El Apolo 15 volvía de la Luna colgado de tres paracaídas. Poco antes de tocar el mar, uno se desinfló. La cápsula cayó más deprisa de lo previsto, a unos 35 kilómetros por hora. El golpe fue fuerte. Los tres astronautas salieron por su propio pie.",
+  "g": "apolo 15, paracaídas, nasa, luna, historia",
+  "v": 5391383,
+  "m": 985337
+ },
+ {
+  "s": "fresnedillas-apolo11",
+  "fecha": "2027-02-15",
+  "hora": "23:00",
+  "t": "El pueblo de Madrid que oyó llegar al hombre a la Luna",
+  "d": "Cuando el Apolo 11 bajaba a la Luna, su voz llegaba a un pueblo de Madrid: Fresnedillas de la Oliva. Allí tenía la NASA una de sus tres grandes estaciones. Por esa antena pasó la frase más esperada, «el Águila ha aterrizado», camino de Houston.\n\nImagen actual del complejo de la NASA en Robledo de Chavela (Madrid), no de la antigua estación de Fresnedillas.",
+  "g": "fresnedillas, apolo 11, madrid, españa, luna",
+  "v": 6868825,
+  "m": 1062074
+ },
+ {
+  "s": "duke-salto-mochila",
+  "fecha": "2027-02-16",
+  "hora": "23:00",
+  "t": "El salto en la Luna que casi le cuesta la vida",
+  "d": "Charlie Duke quiso batir el récord de salto de altura en la Luna. Se pasó de impulso y cayó de espaldas, sobre la mochila que le daba el aire. Si se rompía, podía morir. Se quedó quieto, escuchando. Las bombas seguían funcionando.\n\nImagen de la televisión del Apolo 16; no es el momento de la caída.",
+  "g": "charlie duke, apolo 16, luna, nasa, historia",
+  "v": 6593922,
+  "m": 959330
+ },
+ {
+  "s": "pluton-cenizas",
+  "fecha": "2027-02-17",
+  "hora": "23:00",
+  "t": "Descubrió Plutón y sus cenizas viajaron hasta allí",
+  "d": "Clyde Tombaugh descubrió Plutón en 1930, con 24 años. Murió sin verlo de cerca. La NASA metió una parte de sus cenizas en la sonda New Horizons. Tras más de nueve años de viaje, pasó junto a Plutón y mandó esta foto. En la superficie había un corazón.",
+  "g": "plutón, new horizons, tombaugh, nasa, espacio",
+  "v": 5120525,
+  "m": 246033
+ },
+ {
+  "s": "perseverance-mensaje",
+  "fecha": "2027-02-18",
+  "hora": "23:00",
+  "t": "El mensaje secreto escondido en un paracaídas de Marte",
+  "d": "Este paracaídas se abrió sobre Marte con un mensaje secreto. Bajaba al robot Perseverance. Sus franjas naranjas y blancas eran letras en código binario: «Atrévete a hacer cosas grandes». La NASA dio una pista, y los aficionados lo descifraron en unas horas.\n\nGráfico de la NASA con el paracaídas de Perseverance y su código.",
+  "g": "perseverance, marte, nasa, mensaje secreto, espacio",
+  "v": 5623181,
+  "m": 935485
+ },
+ {
+  "s": "bandera-apolo11",
+  "fecha": "2027-02-19",
+  "hora": "23:00",
+  "t": "La bandera del Apolo 11 se cayó",
+  "d": "La bandera más famosa de la Luna está en el suelo. La clavaron demasiado cerca de la nave. Cuando el Apolo 11 despegó, el chorro del motor la tumbó. Buzz Aldrin contó que la vio caer. Las misiones siguientes aprendieron y las pusieron más lejos.",
+  "g": "apolo 11, bandera, luna, buzz aldrin, historia",
+  "v": 6779622,
+  "m": 715072
+ },
+ {
+  "s": "espejo-luna",
+  "fecha": "2027-02-20",
+  "hora": "23:00",
+  "t": "El aparato del Apolo 11 que todavía funciona",
+  "d": "El Apolo 11 dejó en la Luna un aparato que todavía funciona. Es un panel con 100 espejos pequeños, sin pilas ni cables. Desde la Tierra le disparan un láser, y la luz vuelve en dos segundos y medio. Así se sabe que la Luna se aleja 3,8 centímetros al año.",
+  "g": "apolo 11, luna, láser, espejo, ciencia",
+  "v": 7078854,
+  "m": 1157147
+ },
+ {
+  "s": "ingenuity-wright",
+  "fecha": "2027-02-21",
+  "hora": "23:00",
+  "t": "El helicóptero de Marte llevaba tela del primer avión",
+  "d": "El primer helicóptero que voló en Marte llevaba pegado un trocito de tela del avión de los hermanos Wright, el de 1903. Aquel vuelo duró 12 segundos. El de Ingenuity, 39. La NASA esperaba hacer cinco vuelos. Hizo 72.",
+  "g": "ingenuity, marte, hermanos wright, nasa, espacio",
+  "v": 6255021,
+  "m": 838424
+ },
+ {
+  "s": "intelsat-tres-astronautas",
+  "fecha": "2027-02-22",
+  "hora": "23:00",
+  "t": "Tres astronautas atraparon un satélite con las manos",
+  "d": "Un satélite de cuatro toneladas daba vueltas en una órbita inútil. El aparato para atraparlo falló dos veces. Entonces el Endeavour hizo algo que nunca se había hecho: sacó a tres astronautas a la vez. Lo cogieron con las manos y lo mandaron a su sitio.",
+  "g": "endeavour, satélite, astronautas, nasa, transbordador",
+  "v": 7755827,
+  "m": 648922
+ },
+ {
+  "s": "bean-camara-sol",
+  "fecha": "2027-02-23",
+  "hora": "23:00",
+  "t": "El astronauta que quemó la cámara de televisión en la Luna",
+  "d": "El Apolo 12 llevó a la Luna una cámara de televisión en color. Al moverla, Alan Bean la apuntó sin querer hacia el Sol, y se quemó. Le dio unos golpes con el martillo. No sirvió de nada. El público se quedó sin ver el segundo paseo por la Luna.\n\nFotografía del Apolo 12: Alan Bean junto a la cámara de televisión.",
+  "g": "apolo 12, alan bean, luna, televisión, nasa",
+  "v": 6931558,
+  "m": 646302
+ },
+ {
+  "s": "sally-ride-tampones",
+  "fecha": "2027-02-24",
+  "hora": "23:00",
+  "t": "La pregunta de la NASA a su primera mujer astronauta",
+  "d": "Sally Ride iba a ser la primera estadounidense en el espacio. Al preparar su equipaje, los ingenieros de la NASA le preguntaron si 100 tampones bastarían para una semana. «No, esa no sería la cantidad correcta», contestó. Despegó el 18 de junio de 1983.",
+  "g": "sally ride, nasa, mujeres, transbordador, historia",
+  "v": 4777690,
+  "m": 876464
  }
 ]
